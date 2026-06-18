@@ -78,6 +78,16 @@ python examples/run_frontier_experiment.py \
 
 You can override defaults with `ARB_OPENAI_MODEL` and `ARB_ANTHROPIC_MODEL`.
 
+For a low-cost smoke test before a full sweep:
+
+```bash
+python examples/run_frontier_experiment.py \
+  --llm-models openai:gpt-5.5 \
+  --trials 1 \
+  --probabilities 0.0 \
+  --task-limit 3
+```
+
 ## Failure Taxonomy
 
 ARB supports configurable failure probabilities for:

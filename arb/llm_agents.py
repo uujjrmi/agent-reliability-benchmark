@@ -60,7 +60,11 @@ class OpenAIRecoveryJudge(RecoveryJudge):
         max_retries: int,
     ) -> LLMDecision:
         prompt = _build_recovery_prompt(task, step, response, attempt, max_retries)
-        request: dict[str, object] = {"model": self.model_name, "input": prompt}
+        request: dict[str, object] = {
+            "model": self.model_name,
+            "input": prompt,
+            "max_output_tokens": 160,
+        }
         if self.temperature is not None:
             request["temperature"] = self.temperature
         completion = await self.client.responses.create(**request)
