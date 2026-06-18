@@ -25,11 +25,18 @@ ARB models an agent as an asynchronous policy operating in a lightweight environ
 
 Each benchmark task defines a prompt, expected intermediate tool outputs, and a final answer. This structure makes recovery behavior measurable: if a tool response is corrupted, stale, partial, unavailable, or semantically incorrect, the agent can either detect the issue and recover through retry behavior or proceed with a bad intermediate result.
 
-The included agents are deterministic baselines, not claims about frontier model performance:
+The included deterministic agents provide baseline recovery policies:
 
 - `arb-naive`: no intermediate validation and no retries.
 - `arb-single-retry`: validates intermediate results and retries once.
 - `arb-resilient`: validates intermediate results and retries up to three times.
+
+ARB also includes optional real LLM recovery adapters:
+
+- `openai:<model>`: uses the OpenAI Responses API to judge whether a tool response should be retried.
+- `anthropic:<model>`: uses Anthropic's Messages API to judge whether a tool response should be retried.
+
+These adapters evaluate model-mediated recovery over ARB's controlled tool-plan benchmark. They are intended to measure how frontier models respond to observed infrastructure/tool failures, while keeping the task distribution and injected failures reproducible.
 
 ## Experimental Design
 
@@ -56,6 +63,20 @@ Run a failure-probability sweep:
 ```bash
 python examples/run_failure_sweep.py --trials 3 --probabilities 0.0 0.02 0.05 0.1 0.2
 ```
+
+Run a frontier-model recovery experiment:
+
+```bash
+pip install -e ".[dev,llm]"
+export OPENAI_API_KEY=...
+export ANTHROPIC_API_KEY=...
+python examples/run_frontier_experiment.py \
+  --llm-models openai:gpt-5.5 anthropic:claude-sonnet-4-6 \
+  --trials 1 \
+  --probabilities 0.0 0.02 0.05 0.1 0.2
+```
+
+You can override defaults with `ARB_OPENAI_MODEL` and `ARB_ANTHROPIC_MODEL`.
 
 ## Failure Taxonomy
 
@@ -87,7 +108,7 @@ Cost estimates are simple benchmark accounting signals based on tool-call volume
 
 ## Results
 
-This repository does not include fabricated experimental claims. To generate local results, run:
+This repository does not include fabricated experimental claims. To generate deterministic baseline results, run:
 
 ```bash
 python -m arb.cli --models arb-resilient arb-single-retry arb-naive --trials 5 --failure-probability 0.05
@@ -103,6 +124,13 @@ The command writes:
 - `figures/tool_reliability_analysis.png`
 
 The JSON file includes aggregate statistics computed from the generated trials.
+
+For real LLM results, run `examples/run_frontier_experiment.py` with valid provider API keys. The script writes:
+
+- `results/arb_frontier_results.csv`
+- `results/arb_frontier_results.json`
+
+After running that script, report only the aggregate values from the generated JSON file and the corresponding figures.
 
 ## Visualization
 
@@ -133,13 +161,13 @@ make benchmark
 
 ## Limitations
 
-ARB is intentionally lightweight. The current task suite is synthetic, the included agents are deterministic baselines, and the environment uses in-memory tools rather than production APIs. These choices improve reproducibility and make failure detection measurable, but they do not replace evaluation against real deployed agent stacks.
+ARB is intentionally lightweight. The current task suite is synthetic and the environment uses in-memory tools rather than production APIs. The real LLM adapters measure model-mediated recovery decisions over a controlled tool-plan benchmark; they do not yet evaluate fully open-ended planning or arbitrary tool discovery.
 
 ## Future Work
 
 Useful extensions include:
 
-- Adapters for real LLM APIs and tool-calling traces
+- Tool-calling traces from deployed agent systems
 - More realistic task distributions from software engineering, data analysis, and operations workflows
 - RL-style recovery policies trained against configurable failure curricula
 - Richer failure observability models where intermediate ground truth is unavailable
