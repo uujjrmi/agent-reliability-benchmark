@@ -251,10 +251,26 @@ def _parse_decision(text: str) -> LLMDecision:
         payload = json.loads(stripped)
     except json.JSONDecodeError:
         start = stripped.find("{")
-        end = stripped.rfind("}")
-        if start == -1 or end == -1:
+        if start == -1:
             return LLMDecision(retry=True, reason="non-json model decision")
-        payload = json.loads(stripped[start : end + 1])
+        # Walk forward from start to find the first complete JSON object,
+        # rather than using rfind("}") which would include trailing objects.
+        depth = 0
+        end = -1
+        for i, ch in enumerate(stripped[start:], start):
+            if ch == "{":
+                depth += 1
+            elif ch == "}":
+                depth -= 1
+                if depth == 0:
+                    end = i
+                    break
+        if end == -1:
+            return LLMDecision(retry=True, reason="non-json model decision")
+        try:
+            payload = json.loads(stripped[start : end + 1])
+        except json.JSONDecodeError:
+            return LLMDecision(retry=True, reason="non-json model decision")
     return LLMDecision(
         retry=bool(payload.get("retry", True)),
         reason=str(payload.get("reason", "")),

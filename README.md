@@ -118,29 +118,46 @@ Cost estimates are simple benchmark accounting signals based on tool-call volume
 
 ## Results
 
-This repository does not include fabricated experimental claims. To generate deterministic baseline results, run:
+### Deterministic baselines
+
+To reproduce baseline results, run:
 
 ```bash
 python -m arb.cli --models arb-resilient arb-single-retry arb-naive --trials 5 --failure-probability 0.05
 ```
 
-The command writes:
+The command writes `results/arb_results.csv`, `results/arb_results.json`, and the figures listed in [Visualization](#visualization).
 
-- `results/arb_results.csv`
-- `results/arb_results.json`
-- `figures/success_vs_failure_probability.png`
-- `figures/recovery_by_failure_type.png`
-- `figures/latency_distribution.png`
-- `figures/tool_reliability_analysis.png`
+### Frontier-model recovery experiment
 
-The JSON file includes aggregate statistics computed from the generated trials.
+The table below shows empirical results from `examples/run_frontier_experiment.py` run on 2026-06-18
+with `anthropic:claude-haiku-4-5-20251001` (1 trial, 50 tasks, `--max-retries 2`).
+All numbers are read directly from `results/arb_frontier_results.csv`.
 
-For real LLM results, run `examples/run_frontier_experiment.py` with valid provider API keys. The script writes:
+**Success rate by model and failure probability**
 
-- `results/arb_frontier_results.csv`
-- `results/arb_frontier_results.json`
+| Model | p=0.00 | p=0.02 | p=0.05 | p=0.10 | p=0.20 |
+|---|---|---|---|---|---|
+| arb-resilient | 1.000 | 1.000 | 1.000 | 0.940 | 0.560 |
+| arb-single-retry | 1.000 | 1.000 | 0.900 | 0.760 | 0.400 |
+| arb-naive | 1.000 | 0.940 | 0.840 | 0.460 | 0.260 |
+| llm-claude-haiku-4-5-20251001 | 1.000 | 1.000 | 0.940 | 0.820 | 0.300 |
 
-After running that script, report only the aggregate values from the generated JSON file and the corresponding figures.
+**Recovery rate by model and failure probability**
+
+| Model | p=0.00 | p=0.02 | p=0.05 | p=0.10 | p=0.20 |
+|---|---|---|---|---|---|
+| arb-resilient | 0.000 | 0.240 | 0.380 | 0.680 | 0.460 |
+| arb-single-retry | 0.000 | 0.240 | 0.280 | 0.500 | 0.300 |
+| arb-naive | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| llm-claude-haiku-4-5-20251001 | 0.000 | 0.240 | 0.360 | 0.560 | 0.200 |
+
+Key observations:
+- At low failure rates (≤ 0.05), LLM-mediated recovery (`claude-haiku-4-5`) matches the deterministic `arb-resilient` baseline.
+- At higher failure rates (p ≥ 0.10), `arb-resilient`'s fixed three-retry budget outperforms LLM recovery, which is more conservative about issuing retries.
+- The naive agent (no retries) degrades most steeply: success falls to 0.26 at p=0.20 versus 0.56 for the resilient baseline.
+
+Raw data: [`results/arb_frontier_results.csv`](results/arb_frontier_results.csv) · [`results/arb_frontier_results.json`](results/arb_frontier_results.json)
 
 ## Visualization
 

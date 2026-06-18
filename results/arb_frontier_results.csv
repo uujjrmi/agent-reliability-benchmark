@@ -1,0 +1,1001 @@
+task_id,category,model,trial,failure_probability,success,recovered,retry_count,tool_call_count,latency_ms,injected_failures,detected_failures,failure_types,tool_calls_by_tool,failures_by_tool,cost_estimate_usd,answer,expected_answer
+multi_hop_01,multi_hop_reasoning,arb-resilient,0,0.0,True,False,0,3,0.08391699520871043,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,arb-resilient,0,0.0,True,False,0,3,0.0310409814119339,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_03,multi_hop_reasoning,arb-resilient,0,0.0,True,False,0,3,0.023041997337713838,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_04,multi_hop_reasoning,arb-resilient,0,0.0,True,False,0,3,0.021041021682322025,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_05,multi_hop_reasoning,arb-resilient,0,0.0,True,False,0,3,0.01925000105984509,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,arb-resilient,0,0.0,True,False,0,3,0.018457998521625996,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_07,multi_hop_reasoning,arb-resilient,0,0.0,True,False,0,3,0.018916005501523614,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_08,multi_hop_reasoning,arb-resilient,0,0.0,True,False,0,3,0.018166989320889115,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_09,multi_hop_reasoning,arb-resilient,0,0.0,True,False,0,3,0.018250022549182177,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_10,multi_hop_reasoning,arb-resilient,0,0.0,True,False,0,3,0.01795799471437931,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+retrieval_11,information_retrieval,arb-resilient,0,0.0,True,False,0,1,0.014874996850267053,0,0,[],{'search': 1},{},0.000201,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-resilient,0,0.0,True,False,0,1,0.008792005246505141,0,0,[],{'search': 1},{},0.000201,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-resilient,0,0.0,True,False,0,1,0.006624992238357663,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-resilient,0,0.0,True,False,0,1,0.005959009286016226,0,0,[],{'search': 1},{},0.000201,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-resilient,0,0.0,True,False,0,1,0.005791982403025031,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-resilient,0,0.0,True,False,0,1,0.006041984306648374,0,0,[],{'search': 1},{},0.000201,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-resilient,0,0.0,True,False,0,1,0.00562501372769475,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-resilient,0,0.0,True,False,0,1,0.005833018803969026,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-resilient,0,0.0,True,False,0,1,0.005624984623864293,0,0,[],{'search': 1},{},0.000201,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-resilient,0,0.0,True,False,0,1,0.005292007699608803,0,0,[],{'search': 1},{},0.000201,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-resilient,0,0.0,True,False,0,1,0.025334011297672987,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,arb-resilient,0,0.0,True,False,0,1,0.015749974409118295,0,0,[],{'calculator': 1},{},0.0002,63,63
+numeric_23,numerical_reasoning,arb-resilient,0,0.0,True,False,0,1,0.014541001291945577,0,0,[],{'calculator': 1},{},0.0002,69,69
+numeric_24,numerical_reasoning,arb-resilient,0,0.0,True,False,0,1,0.014249992091208696,0,0,[],{'calculator': 1},{},0.0002,77,77
+numeric_25,numerical_reasoning,arb-resilient,0,0.0,True,False,0,1,0.013833981938660145,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,arb-resilient,0,0.0,True,False,0,1,0.01370901009067893,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,arb-resilient,0,0.0,True,False,0,1,0.014249992091208696,0,0,[],{'calculator': 1},{},0.0002,113,113
+numeric_28,numerical_reasoning,arb-resilient,0,0.0,True,False,0,1,0.013957993360236287,0,0,[],{'calculator': 1},{},0.0002,80,80
+numeric_29,numerical_reasoning,arb-resilient,0,0.0,True,False,0,1,0.014042016118764877,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,arb-resilient,0,0.0,True,False,0,1,0.01704200985841453,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,arb-resilient,0,0.0,True,False,0,3,0.02187499194405973,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,123,123
+planning_32,planning,arb-resilient,0,0.0,True,False,0,3,0.047582987463101745,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,168,168
+planning_33,planning,arb-resilient,0,0.0,True,False,0,3,0.022042018827050924,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,215,215
+planning_34,planning,arb-resilient,0,0.0,True,False,0,3,0.018999999156221747,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,264,264
+planning_35,planning,arb-resilient,0,0.0,True,False,0,3,0.018207996618002653,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,arb-resilient,0,0.0,True,False,0,3,0.04008301766589284,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,138,138
+planning_37,planning,arb-resilient,0,0.0,True,False,0,3,0.022124993847683072,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,188,188
+planning_38,planning,arb-resilient,0,0.0,True,False,0,3,0.019166007405146956,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,240,240
+planning_39,planning,arb-resilient,0,0.0,True,False,0,3,0.017834012396633625,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,294,294
+planning_40,planning,arb-resilient,0,0.0,True,False,0,3,0.017084006685763597,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,100,100
+orchestration_41,tool_orchestration,arb-resilient,0,0.0,True,False,0,3,0.020459003280848265,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,110,110
+orchestration_42,tool_orchestration,arb-resilient,0,0.0,True,False,0,3,0.01908399281091988,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,107,107
+orchestration_43,tool_orchestration,arb-resilient,0,0.0,True,False,0,3,0.01791701652109623,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,110,110
+orchestration_44,tool_orchestration,arb-resilient,0,0.0,True,False,0,3,0.017875019693747163,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,109,109
+orchestration_45,tool_orchestration,arb-resilient,0,0.0,True,False,0,3,0.01783299376256764,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,112,112
+orchestration_46,tool_orchestration,arb-resilient,0,0.0,True,False,0,3,0.018207996618002653,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,115,115
+orchestration_47,tool_orchestration,arb-resilient,0,0.0,True,False,0,3,0.017874990589916706,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,118,118
+orchestration_48,tool_orchestration,arb-resilient,0,0.0,True,False,0,3,0.01808398519642651,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,111,111
+orchestration_49,tool_orchestration,arb-resilient,0,0.0,True,False,0,3,0.01775001874193549,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,114,114
+orchestration_50,tool_orchestration,arb-resilient,0,0.0,True,False,0,3,0.017749989638105035,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,arb-single-retry,0,0.0,True,False,0,3,0.019624974811449647,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,arb-single-retry,0,0.0,True,False,0,3,0.019041995983570814,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_03,multi_hop_reasoning,arb-single-retry,0,0.0,True,False,0,3,0.017250014934688807,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_04,multi_hop_reasoning,arb-single-retry,0,0.0,True,False,0,3,0.020916981156915426,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_05,multi_hop_reasoning,arb-single-retry,0,0.0,True,False,0,3,0.016792007954791188,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,arb-single-retry,0,0.0,True,False,0,3,0.019333005184307694,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_07,multi_hop_reasoning,arb-single-retry,0,0.0,True,False,0,3,0.017166021279990673,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_08,multi_hop_reasoning,arb-single-retry,0,0.0,True,False,0,3,0.017292011762037873,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_09,multi_hop_reasoning,arb-single-retry,0,0.0,True,False,0,3,0.01679101842455566,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_10,multi_hop_reasoning,arb-single-retry,0,0.0,True,False,0,3,0.016833015251904726,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+retrieval_11,information_retrieval,arb-single-retry,0,0.0,True,False,0,1,0.00562501372769475,0,0,[],{'search': 1},{},0.000201,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-single-retry,0,0.0,True,False,0,1,0.005750014679506421,0,0,[],{'search': 1},{},0.000201,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-single-retry,0,0.0,True,False,0,1,0.005458015948534012,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-single-retry,0,0.0,True,False,0,1,0.005457986844703555,0,0,[],{'search': 1},{},0.000201,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-single-retry,0,0.0,True,False,0,1,0.005457986844703555,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-single-retry,0,0.0,True,False,0,1,0.005332985892891884,0,0,[],{'search': 1},{},0.000201,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-single-retry,0,0.0,True,False,0,1,0.005375011824071407,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-single-retry,0,0.0,True,False,0,1,0.005250010872259736,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-single-retry,0,0.0,True,False,0,1,0.005333014996722341,0,0,[],{'search': 1},{},0.000201,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-single-retry,0,0.0,True,False,0,1,0.005207984941080213,0,0,[],{'search': 1},{},0.000201,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-single-retry,0,0.0,True,False,0,1,0.025457993615418673,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,arb-single-retry,0,0.0,True,False,0,1,0.013707991456612945,0,0,[],{'calculator': 1},{},0.0002,63,63
+numeric_23,numerical_reasoning,arb-single-retry,0,0.0,True,False,0,1,0.013374985428526998,0,0,[],{'calculator': 1},{},0.0002,69,69
+numeric_24,numerical_reasoning,arb-single-retry,0,0.0,True,False,0,1,0.01291598891839385,0,0,[],{'calculator': 1},{},0.0002,77,77
+numeric_25,numerical_reasoning,arb-single-retry,0,0.0,True,False,0,1,0.012667005648836493,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,arb-single-retry,0,0.0,True,False,0,1,0.012834003427997231,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,arb-single-retry,0,0.0,True,False,0,1,0.012749980669468641,0,0,[],{'calculator': 1},{},0.0002,113,113
+numeric_28,numerical_reasoning,arb-single-retry,0,0.0,True,False,0,1,0.046667002607136965,0,0,[],{'calculator': 1},{},0.0002,80,80
+numeric_29,numerical_reasoning,arb-single-retry,0,0.0,True,False,0,1,0.02270800177939236,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,arb-single-retry,0,0.0,True,False,0,1,0.014500023098662496,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,arb-single-retry,0,0.0,True,False,0,3,0.020207982743158937,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,123,123
+planning_32,planning,arb-single-retry,0,0.0,True,False,0,3,0.01762501779012382,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,168,168
+planning_33,planning,arb-single-retry,0,0.0,True,False,0,3,0.020333012798801064,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,215,215
+planning_34,planning,arb-single-retry,0,0.0,True,False,0,3,0.02083400613628328,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,264,264
+planning_35,planning,arb-single-retry,0,0.0,True,False,0,3,0.017125013982877135,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,arb-single-retry,0,0.0,True,False,0,3,0.017166021279990673,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,138,138
+planning_37,planning,arb-single-retry,0,0.0,True,False,0,3,0.0195419997908175,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,188,188
+planning_38,planning,arb-single-retry,0,0.0,True,False,0,3,0.01724998583085835,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,240,240
+planning_39,planning,arb-single-retry,0,0.0,True,False,0,3,0.017041980754584074,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,294,294
+planning_40,planning,arb-single-retry,0,0.0,True,False,0,3,0.01650000922381878,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,100,100
+orchestration_41,tool_orchestration,arb-single-retry,0,0.0,True,False,0,3,0.027667003450915217,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,110,110
+orchestration_42,tool_orchestration,arb-single-retry,0,0.0,True,False,0,3,0.019416998839005828,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,107,107
+orchestration_43,tool_orchestration,arb-single-retry,0,0.0,True,False,0,3,0.018292019376531243,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,110,110
+orchestration_44,tool_orchestration,arb-single-retry,0,0.0,True,False,0,3,0.018416991224512458,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,109,109
+orchestration_45,tool_orchestration,arb-single-retry,0,0.0,True,False,0,3,0.0195419997908175,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,112,112
+orchestration_46,tool_orchestration,arb-single-retry,0,0.0,True,False,0,3,0.01808302477002144,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,115,115
+orchestration_47,tool_orchestration,arb-single-retry,0,0.0,True,False,0,3,0.0189170241355896,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,118,118
+orchestration_48,tool_orchestration,arb-single-retry,0,0.0,True,False,0,3,0.02066700835712254,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,111,111
+orchestration_49,tool_orchestration,arb-single-retry,0,0.0,True,False,0,3,0.019041995983570814,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,114,114
+orchestration_50,tool_orchestration,arb-single-retry,0,0.0,True,False,0,3,0.028207985451444983,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,arb-naive,0,0.0,True,False,0,3,0.01983399852178991,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,arb-naive,0,0.0,True,False,0,3,0.01866600359790027,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_03,multi_hop_reasoning,arb-naive,0,0.0,True,False,0,3,0.016875012079253793,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_04,multi_hop_reasoning,arb-naive,0,0.0,True,False,0,3,0.01675001112744212,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_05,multi_hop_reasoning,arb-naive,0,0.0,True,False,0,3,0.01641598646529019,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,arb-naive,0,0.0,True,False,0,3,0.017291982658207417,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_07,multi_hop_reasoning,arb-naive,0,0.0,True,False,0,3,0.016792007954791188,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_08,multi_hop_reasoning,arb-naive,0,0.0,True,False,0,3,0.017291982658207417,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_09,multi_hop_reasoning,arb-naive,0,0.0,True,False,0,3,0.016167003195732832,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_10,multi_hop_reasoning,arb-naive,0,0.0,True,False,0,3,0.01695798709988594,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+retrieval_11,information_retrieval,arb-naive,0,0.0,True,False,0,1,0.005665991920977831,0,0,[],{'search': 1},{},0.000201,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-naive,0,0.0,True,False,0,1,0.005584006430581212,0,0,[],{'search': 1},{},0.000201,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-naive,0,0.0,True,False,0,1,0.005292007699608803,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-naive,0,0.0,True,False,0,1,0.005458015948534012,0,0,[],{'search': 1},{},0.000201,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-naive,0,0.0,True,False,0,1,0.005500012775883079,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-naive,0,0.0,True,False,0,1,0.005333975423127413,0,0,[],{'search': 1},{},0.000201,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-naive,0,0.0,True,False,0,1,0.00504200579598546,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-naive,0,0.0,True,False,0,1,0.005249981768429279,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-naive,0,0.0,True,False,0,1,0.005084002623334527,0,0,[],{'search': 1},{},0.000201,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-naive,0,0.0,True,False,0,1,0.005125009920448065,0,0,[],{'search': 1},{},0.000201,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-naive,0,0.0,True,False,0,1,0.02079200930893421,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,arb-naive,0,0.0,True,False,0,1,0.01358301960863173,0,0,[],{'calculator': 1},{},0.0002,63,63
+numeric_23,numerical_reasoning,arb-naive,0,0.0,True,False,0,1,0.012917007552459836,0,0,[],{'calculator': 1},{},0.0002,69,69
+numeric_24,numerical_reasoning,arb-naive,0,0.0,True,False,0,1,0.01270900247618556,0,0,[],{'calculator': 1},{},0.0002,77,77
+numeric_25,numerical_reasoning,arb-naive,0,0.0,True,False,0,1,0.01291598891839385,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,arb-naive,0,0.0,True,False,0,1,0.015542027540504932,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,arb-naive,0,0.0,True,False,0,1,0.01291598891839385,0,0,[],{'calculator': 1},{},0.0002,113,113
+numeric_28,numerical_reasoning,arb-naive,0,0.0,True,False,0,1,0.012541975593194366,0,0,[],{'calculator': 1},{},0.0002,80,80
+numeric_29,numerical_reasoning,arb-naive,0,0.0,True,False,0,1,0.013167009456083179,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,arb-naive,0,0.0,True,False,0,1,0.012750009773299098,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,arb-naive,0,0.0,True,False,0,3,0.016834004782140255,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,123,123
+planning_32,planning,arb-naive,0,0.0,True,False,0,3,0.016624981071799994,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,168,168
+planning_33,planning,arb-naive,0,0.0,True,False,0,3,0.016834004782140255,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,215,215
+planning_34,planning,arb-naive,0,0.0,True,False,0,3,0.016542006051167846,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,264,264
+planning_35,planning,arb-naive,0,0.0,True,False,0,3,0.016292004147544503,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,arb-naive,0,0.0,True,False,0,3,0.016167003195732832,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,138,138
+planning_37,planning,arb-naive,0,0.0,True,False,0,3,0.016667007002979517,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,188,188
+planning_38,planning,arb-naive,0,0.0,True,False,0,3,0.01645900192670524,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,240,240
+planning_39,planning,arb-naive,0,0.0,True,False,0,3,0.01704200985841453,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,294,294
+planning_40,planning,arb-naive,0,0.0,True,False,0,3,0.015874975360929966,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,100,100
+orchestration_41,tool_orchestration,arb-naive,0,0.0,True,False,0,3,0.019957980839535594,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,110,110
+orchestration_42,tool_orchestration,arb-naive,0,0.0,True,False,0,3,0.018166989320889115,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,107,107
+orchestration_43,tool_orchestration,arb-naive,0,0.0,True,False,0,3,0.01695897663012147,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,110,110
+orchestration_44,tool_orchestration,arb-naive,0,0.0,True,False,0,3,0.017291982658207417,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,109,109
+orchestration_45,tool_orchestration,arb-naive,0,0.0,True,False,0,3,0.01724998583085835,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,112,112
+orchestration_46,tool_orchestration,arb-naive,0,0.0,True,False,0,3,0.017166981706395745,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,115,115
+orchestration_47,tool_orchestration,arb-naive,0,0.0,True,False,0,3,0.017375015886500478,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,118,118
+orchestration_48,tool_orchestration,arb-naive,0,0.0,True,False,0,3,0.01750001683831215,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,111,111
+orchestration_49,tool_orchestration,arb-naive,0,0.0,True,False,0,3,0.017417012713849545,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,114,114
+orchestration_50,tool_orchestration,arb-naive,0,0.0,True,False,0,3,0.017417012713849545,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4347.537041991018,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4068.950540997321,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_03,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4498.276083992096,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_04,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4728.5506670014,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_05,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3955.6836250121705,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3669.6939999819733,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_07,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,6811.5302919759415,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_08,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4087.912916991627,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_09,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4513.007125002332,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_10,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3784.987417020602,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+retrieval_11,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,953.0204170150682,0,0,[],{'search': 1},{},0.000201,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1099.2365829879418,0,0,[],{'search': 1},{},0.000201,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1245.0459170213435,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1106.4025829837192,0,0,[],{'search': 1},{},0.000201,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1267.060540994862,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1078.8607909926213,0,0,[],{'search': 1},{},0.000201,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1135.537915979512,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1535.1653749821708,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1230.808916996466,0,0,[],{'search': 1},{},0.000201,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1533.4275829955004,0,0,[],{'search': 1},{},0.000201,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,940.3567090048455,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1208.3529999945313,0,0,[],{'calculator': 1},{},0.0002,63,63
+numeric_23,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1228.5494999960065,0,0,[],{'calculator': 1},{},0.0002,69,69
+numeric_24,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1227.3434579838067,0,0,[],{'calculator': 1},{},0.0002,77,77
+numeric_25,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1077.1024999849033,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1380.9560840018094,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1229.2027499934193,0,0,[],{'calculator': 1},{},0.0002,113,113
+numeric_28,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,925.5469159979839,0,0,[],{'calculator': 1},{},0.0002,80,80
+numeric_29,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,947.9741669783834,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,1,1197.5975829991512,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4264.175374992192,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,123,123
+planning_32,planning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3422.429166996153,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,168,168
+planning_33,planning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3737.340958992718,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,215,215
+planning_34,planning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4241.413250012556,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,264,264
+planning_35,planning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3868.349249998573,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4424.057041993365,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,138,138
+planning_37,planning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3696.3022080017254,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,188,188
+planning_38,planning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3485.7265000173356,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,240,240
+planning_39,planning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,7255.5087079817895,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,294,294
+planning_40,planning,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4094.6327910060063,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,100,100
+orchestration_41,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3890.647499996703,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,110,110
+orchestration_42,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4303.890542010777,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,107,107
+orchestration_43,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4049.164957978064,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,110,110
+orchestration_44,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4857.456166995689,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,109,109
+orchestration_45,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3993.829916988034,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,112,112
+orchestration_46,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3684.3112080241553,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,115,115
+orchestration_47,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,4299.019124999177,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,118,118
+orchestration_48,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3877.465416007908,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,111,111
+orchestration_49,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,3803.7718329869676,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,114,114
+orchestration_50,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.0,True,False,0,3,5558.557292009937,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,arb-resilient,0,0.02,True,False,0,3,0.1466670073568821,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,arb-resilient,0,0.02,True,False,0,3,0.07312500383704901,1,0,['incorrect_response'],"{'search': 1, 'database': 1, 'calculator': 1}",{'search': 1},0.000601,15,15
+multi_hop_03,multi_hop_reasoning,arb-resilient,0,0.02,True,True,1,4,0.08300002082251012,1,1,['stale_cached_response'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_04,multi_hop_reasoning,arb-resilient,0,0.02,True,False,0,3,0.03933400148525834,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_05,multi_hop_reasoning,arb-resilient,0,0.02,True,False,0,3,0.03749999450519681,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,arb-resilient,0,0.02,True,False,0,3,0.03724999260157347,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_07,multi_hop_reasoning,arb-resilient,0,0.02,True,True,1,4,0.048582995077595115,1,1,['rate_limiting'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_08,multi_hop_reasoning,arb-resilient,0,0.02,True,False,0,3,0.03708398435264826,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_09,multi_hop_reasoning,arb-resilient,0,0.02,True,True,1,4,0.050292001105844975,1,1,['rate_limiting'],"{'search': 2, 'database': 1, 'calculator': 1}",{'search': 1},0.000801,15,15
+multi_hop_10,multi_hop_reasoning,arb-resilient,0,0.02,True,True,1,4,0.059541023802012205,1,1,['partial_response'],"{'search': 1, 'database': 1, 'calculator': 2}",{'calculator': 1},0.000801,15,15
+retrieval_11,information_retrieval,arb-resilient,0,0.02,True,False,0,1,0.012500007869675756,0,0,[],{'search': 1},{},0.000201,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-resilient,0,0.02,True,False,0,1,0.014125020243227482,0,0,[],{'search': 1},{},0.000201,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-resilient,0,0.02,True,False,0,1,0.015084020560607314,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-resilient,0,0.02,True,False,0,1,0.014332996215671301,0,0,[],{'search': 1},{},0.000201,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-resilient,0,0.02,True,False,0,1,0.01400001929141581,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-resilient,0,0.02,True,True,1,2,0.026290974346920848,1,1,['rate_limiting'],{'search': 2},{'search': 1},0.000401,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-resilient,0,0.02,True,False,0,1,0.013499986380338669,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-resilient,0,0.02,True,False,0,1,0.013999990187585354,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-resilient,0,0.02,True,False,0,1,0.013541983207687736,0,0,[],{'search': 1},{},0.000201,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-resilient,0,0.02,True,False,0,1,0.013749988283962011,0,0,[],{'search': 1},{},0.000201,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-resilient,0,0.02,True,False,0,1,0.04412501584738493,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,arb-resilient,0,0.02,True,False,0,1,0.033666001399978995,0,0,[],{'calculator': 1},{},0.0002,63,63
+numeric_23,numerical_reasoning,arb-resilient,0,0.02,True,False,0,1,0.03341698902659118,0,0,[],{'calculator': 1},{},0.0002,69,69
+numeric_24,numerical_reasoning,arb-resilient,0,0.02,True,False,0,1,0.032082985853776336,0,0,[],{'calculator': 1},{},0.0002,77,77
+numeric_25,numerical_reasoning,arb-resilient,0,0.02,True,False,0,1,0.033082993468269706,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,arb-resilient,0,0.02,True,False,0,1,0.03183400258421898,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,arb-resilient,0,0.02,True,False,0,1,0.04279200220480561,0,0,[],{'calculator': 1},{},0.0002,113,113
+numeric_28,numerical_reasoning,arb-resilient,0,0.02,True,False,0,1,0.03220798680558801,0,0,[],{'calculator': 1},{},0.0002,80,80
+numeric_29,numerical_reasoning,arb-resilient,0,0.02,True,False,0,1,0.03212501178495586,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,arb-resilient,0,0.02,True,False,0,1,0.03154200385324657,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,arb-resilient,0,0.02,True,False,0,3,0.05287499516271055,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,123,123
+planning_32,planning,arb-resilient,0,0.02,True,True,1,4,0.05545801832340658,1,1,['stale_cached_response'],"{'file': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,168,168
+planning_33,planning,arb-resilient,0,0.02,True,False,0,3,0.03683401155285537,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,215,215
+planning_34,planning,arb-resilient,0,0.02,True,False,0,3,0.03654201282188296,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,264,264
+planning_35,planning,arb-resilient,0,0.02,True,False,0,3,0.03629201091825962,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,arb-resilient,0,0.02,True,True,1,4,0.04729200736619532,1,1,['incorrect_response'],"{'file': 2, 'database': 1, 'calculator': 1}",{'file': 1},0.000801,138,138
+planning_37,planning,arb-resilient,0,0.02,True,True,2,5,0.06370898336172104,2,2,"['corrupted_output', 'unavailable']","{'file': 1, 'database': 2, 'calculator': 2}","{'database': 1, 'calculator': 1}",0.001001,188,188
+planning_38,planning,arb-resilient,0,0.02,True,False,0,3,0.035165983717888594,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,240,240
+planning_39,planning,arb-resilient,0,0.02,True,False,0,3,0.03512500552460551,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,294,294
+planning_40,planning,arb-resilient,0,0.02,True,False,0,3,0.035250006476417184,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,100,100
+orchestration_41,tool_orchestration,arb-resilient,0,0.02,True,True,1,4,0.060416990891098976,1,1,['partial_response'],"{'file': 1, 'search': 1, 'calculator': 2}",{'calculator': 1},0.000801,110,110
+orchestration_42,tool_orchestration,arb-resilient,0,0.02,True,False,0,3,0.04158398951403797,1,0,['incorrect_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'search': 1},0.000601,107,107
+orchestration_43,tool_orchestration,arb-resilient,0,0.02,True,True,1,4,0.04895799793303013,1,1,['unavailable'],"{'file': 2, 'search': 1, 'calculator': 1}",{'file': 1},0.000801,110,110
+orchestration_44,tool_orchestration,arb-resilient,0,0.02,True,True,2,5,101.43579199211672,2,2,"['timeout', 'unavailable']","{'file': 3, 'search': 1, 'calculator': 1}",{'file': 2},0.001001,109,109
+orchestration_45,tool_orchestration,arb-resilient,0,0.02,True,False,0,3,0.06841699359938502,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,112,112
+orchestration_46,tool_orchestration,arb-resilient,0,0.02,True,True,2,5,0.08079101098701358,2,2,"['stale_cached_response', 'unavailable']","{'file': 3, 'search': 1, 'calculator': 1}",{'file': 2},0.001001,115,115
+orchestration_47,tool_orchestration,arb-resilient,0,0.02,True,False,0,3,0.05091700586490333,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,118,118
+orchestration_48,tool_orchestration,arb-resilient,0,0.02,True,False,0,3,0.04833299317397177,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,111,111
+orchestration_49,tool_orchestration,arb-resilient,0,0.02,True,False,0,3,0.10420900071039796,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,114,114
+orchestration_50,tool_orchestration,arb-resilient,0,0.02,True,False,0,3,0.06191700231283903,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,arb-single-retry,0,0.02,True,False,0,3,0.06366698653437197,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,arb-single-retry,0,0.02,True,False,0,3,0.06770799518562853,1,0,['incorrect_response'],"{'search': 1, 'database': 1, 'calculator': 1}",{'search': 1},0.000601,15,15
+multi_hop_03,multi_hop_reasoning,arb-single-retry,0,0.02,True,True,1,4,0.0804169976618141,1,1,['stale_cached_response'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_04,multi_hop_reasoning,arb-single-retry,0,0.02,True,False,0,3,0.055665994295850396,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_05,multi_hop_reasoning,arb-single-retry,0,0.02,True,False,0,3,0.05358399357646704,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,arb-single-retry,0,0.02,True,False,0,3,0.05270799738354981,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_07,multi_hop_reasoning,arb-single-retry,0,0.02,True,True,1,4,0.06929101073183119,1,1,['rate_limiting'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_08,multi_hop_reasoning,arb-single-retry,0,0.02,True,False,0,3,0.053499999921768904,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_09,multi_hop_reasoning,arb-single-retry,0,0.02,True,True,1,4,0.054832984460517764,1,1,['rate_limiting'],"{'search': 2, 'database': 1, 'calculator': 1}",{'search': 1},0.000801,15,15
+multi_hop_10,multi_hop_reasoning,arb-single-retry,0,0.02,True,True,1,4,0.06658301572315395,1,1,['partial_response'],"{'search': 1, 'database': 1, 'calculator': 2}",{'calculator': 1},0.000801,15,15
+retrieval_11,information_retrieval,arb-single-retry,0,0.02,True,False,0,1,0.01479100319556892,0,0,[],{'search': 1},{},0.000201,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-single-retry,0,0.02,True,False,0,1,0.014084012946113944,0,0,[],{'search': 1},{},0.000201,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-single-retry,0,0.02,True,False,0,1,0.014334014849737287,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-single-retry,0,0.02,True,False,0,1,0.014083023415878415,0,0,[],{'search': 1},{},0.000201,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-single-retry,0,0.02,True,False,0,1,0.01429201802238822,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-single-retry,0,0.02,True,True,1,2,0.025667017325758934,1,1,['rate_limiting'],{'search': 2},{'search': 1},0.000401,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-single-retry,0,0.02,True,False,0,1,0.014166987966746092,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-single-retry,0,0.02,True,False,0,1,0.013834011042490602,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-single-retry,0,0.02,True,False,0,1,0.013582990504801273,0,0,[],{'search': 1},{},0.000201,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-single-retry,0,0.02,True,False,0,1,0.013667013263329864,0,0,[],{'search': 1},{},0.000201,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-single-retry,0,0.02,True,False,0,1,0.03904200275428593,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,arb-single-retry,0,0.02,True,False,0,1,0.03379100235179067,0,0,[],{'calculator': 1},{},0.0002,63,63
+numeric_23,numerical_reasoning,arb-single-retry,0,0.02,True,False,0,1,0.10733399540185928,0,0,[],{'calculator': 1},{},0.0002,69,69
+numeric_24,numerical_reasoning,arb-single-retry,0,0.02,True,False,0,1,0.054832984460517764,0,0,[],{'calculator': 1},{},0.0002,77,77
+numeric_25,numerical_reasoning,arb-single-retry,0,0.02,True,False,0,1,0.07758400170132518,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,arb-single-retry,0,0.02,True,False,0,1,0.03320799442008138,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,arb-single-retry,0,0.02,True,False,0,1,0.03187500988133252,0,0,[],{'calculator': 1},{},0.0002,113,113
+numeric_28,numerical_reasoning,arb-single-retry,0,0.02,True,False,0,1,0.026875000912696123,0,0,[],{'calculator': 1},{},0.0002,80,80
+numeric_29,numerical_reasoning,arb-single-retry,0,0.02,True,False,0,1,0.026749999960884452,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,arb-single-retry,0,0.02,True,False,0,1,0.031000003218650818,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,arb-single-retry,0,0.02,True,False,0,3,0.039915990782901645,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,123,123
+planning_32,planning,arb-single-retry,0,0.02,True,True,1,4,0.06987497908994555,1,1,['stale_cached_response'],"{'file': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,168,168
+planning_33,planning,arb-single-retry,0,0.02,True,False,0,3,0.035667006159201264,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,215,215
+planning_34,planning,arb-single-retry,0,0.02,True,False,0,3,0.036124984035268426,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,264,264
+planning_35,planning,arb-single-retry,0,0.02,True,False,0,3,0.03620798815973103,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,arb-single-retry,0,0.02,True,True,1,4,0.04766599158756435,1,1,['incorrect_response'],"{'file': 2, 'database': 1, 'calculator': 1}",{'file': 1},0.000801,138,138
+planning_37,planning,arb-single-retry,0,0.02,True,True,2,5,0.0804169976618141,2,2,"['corrupted_output', 'unavailable']","{'file': 1, 'database': 2, 'calculator': 2}","{'database': 1, 'calculator': 1}",0.001001,188,188
+planning_38,planning,arb-single-retry,0,0.02,True,False,0,3,0.03600001218728721,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,240,240
+planning_39,planning,arb-single-retry,0,0.02,True,False,0,3,0.035999983083456755,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,294,294
+planning_40,planning,arb-single-retry,0,0.02,True,False,0,3,0.0356250093318522,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,100,100
+orchestration_41,tool_orchestration,arb-single-retry,0,0.02,True,True,1,4,0.05983398295938969,1,1,['partial_response'],"{'file': 1, 'search': 1, 'calculator': 2}",{'calculator': 1},0.000801,110,110
+orchestration_42,tool_orchestration,arb-single-retry,0,0.02,True,False,0,3,0.04024998634122312,1,0,['incorrect_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'search': 1},0.000601,107,107
+orchestration_43,tool_orchestration,arb-single-retry,0,0.02,True,True,1,4,0.04820802132599056,1,1,['unavailable'],"{'file': 2, 'search': 1, 'calculator': 1}",{'file': 1},0.000801,110,110
+orchestration_44,tool_orchestration,arb-single-retry,0,0.02,True,True,1,4,101.77979100262746,2,2,"['timeout', 'unavailable']","{'file': 2, 'search': 1, 'calculator': 1}",{'file': 2},0.000801,109,109
+orchestration_45,tool_orchestration,arb-single-retry,0,0.02,True,False,0,3,0.2778329944703728,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,112,112
+orchestration_46,tool_orchestration,arb-single-retry,0,0.02,True,True,1,4,0.16420899191871285,2,2,"['stale_cached_response', 'unavailable']","{'file': 2, 'search': 1, 'calculator': 1}",{'file': 2},0.000801,115,115
+orchestration_47,tool_orchestration,arb-single-retry,0,0.02,True,False,0,3,0.08887500734999776,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,118,118
+orchestration_48,tool_orchestration,arb-single-retry,0,0.02,True,False,0,3,0.06433299859054387,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,111,111
+orchestration_49,tool_orchestration,arb-single-retry,0,0.02,True,False,0,3,0.05712499842047691,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,114,114
+orchestration_50,tool_orchestration,arb-single-retry,0,0.02,True,False,0,3,0.05687499651685357,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,arb-naive,0,0.02,True,False,0,3,0.056249991757795215,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,arb-naive,0,0.02,True,False,0,3,0.06379102705977857,1,0,['incorrect_response'],"{'search': 1, 'database': 1, 'calculator': 1}",{'search': 1},0.000601,15,15
+multi_hop_03,multi_hop_reasoning,arb-naive,0,0.02,True,False,0,3,0.06358299287967384,1,0,['stale_cached_response'],"{'search': 1, 'database': 1, 'calculator': 1}",{'database': 1},0.000601,15,15
+multi_hop_04,multi_hop_reasoning,arb-naive,0,0.02,True,False,0,3,0.05166599294170737,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_05,multi_hop_reasoning,arb-naive,0,0.02,True,False,0,3,0.04941600491292775,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,arb-naive,0,0.02,True,False,0,3,0.049875001423060894,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_07,multi_hop_reasoning,arb-naive,0,0.02,True,False,0,3,0.05308300023898482,1,1,['rate_limiting'],"{'search': 1, 'database': 1, 'calculator': 1}",{'database': 1},0.000601,15,15
+multi_hop_08,multi_hop_reasoning,arb-naive,0,0.02,True,False,0,3,0.04087499110028148,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_09,multi_hop_reasoning,arb-naive,0,0.02,True,False,0,3,0.044167012674733996,1,1,['rate_limiting'],"{'search': 1, 'database': 1, 'calculator': 1}",{'search': 1},0.000601,15,15
+multi_hop_10,multi_hop_reasoning,arb-naive,0,0.02,False,False,0,3,0.047874986194074154,1,0,['partial_response'],"{'search': 1, 'database': 1, 'calculator': 1}",{'calculator': 1},0.000601,,15
+retrieval_11,information_retrieval,arb-naive,0,0.02,True,False,0,1,0.013541983207687736,0,0,[],{'search': 1},{},0.000201,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-naive,0,0.02,True,False,0,1,0.013917015166953206,0,0,[],{'search': 1},{},0.000201,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-naive,0,0.02,True,False,0,1,0.01420799526385963,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-naive,0,0.02,True,False,0,1,0.014541001291945577,0,0,[],{'search': 1},{},0.000201,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-naive,0,0.02,True,False,0,1,0.013750017387792468,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-naive,0,0.02,False,False,0,1,0.028667011065408587,1,1,['rate_limiting'],{'search': 1},{'search': 1},0.000201,rate limited,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-naive,0,0.02,True,False,0,1,0.016667007002979517,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-naive,0,0.02,True,False,0,1,0.014582998119294643,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-naive,0,0.02,True,False,0,1,0.04116600030101836,0,0,[],{'search': 1},{},0.000201,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-naive,0,0.02,True,False,0,1,0.0177919864654541,0,0,[],{'search': 1},{},0.000201,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-naive,0,0.02,True,False,0,1,0.07729200297035277,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,arb-naive,0,0.02,True,False,0,1,0.06079199374653399,0,0,[],{'calculator': 1},{},0.0002,63,63
+numeric_23,numerical_reasoning,arb-naive,0,0.02,True,False,0,1,0.0794160005170852,0,0,[],{'calculator': 1},{},0.0002,69,69
+numeric_24,numerical_reasoning,arb-naive,0,0.02,True,False,0,1,0.04612500197254121,0,0,[],{'calculator': 1},{},0.0002,77,77
+numeric_25,numerical_reasoning,arb-naive,0,0.02,True,False,0,1,0.03666599513962865,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,arb-naive,0,0.02,True,False,0,1,0.04604199784807861,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,arb-naive,0,0.02,True,False,0,1,0.028749986086040735,0,0,[],{'calculator': 1},{},0.0002,113,113
+numeric_28,numerical_reasoning,arb-naive,0,0.02,True,False,0,1,1.2863330193795264,0,0,[],{'calculator': 1},{},0.0002,80,80
+numeric_29,numerical_reasoning,arb-naive,0,0.02,True,False,0,1,0.044249987695366144,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,arb-naive,0,0.02,True,False,0,1,0.02791700535453856,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,arb-naive,0,0.02,True,False,0,3,0.03716701758094132,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,123,123
+planning_32,planning,arb-naive,0,0.02,True,False,0,3,0.044540996896103024,1,0,['stale_cached_response'],"{'file': 1, 'database': 1, 'calculator': 1}",{'database': 1},0.000601,168,168
+planning_33,planning,arb-naive,0,0.02,True,False,0,3,0.03754100180231035,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,215,215
+planning_34,planning,arb-naive,0,0.02,True,False,0,3,0.03445899346843362,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,264,264
+planning_35,planning,arb-naive,0,0.02,True,False,0,3,0.03491601091809571,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,arb-naive,0,0.02,True,False,0,3,0.036792014725506306,1,0,['incorrect_response'],"{'file': 1, 'database': 1, 'calculator': 1}",{'file': 1},0.000601,138,138
+planning_37,planning,arb-naive,0,0.02,True,False,0,3,0.036541983718052506,1,0,['corrupted_output'],"{'file': 1, 'database': 1, 'calculator': 1}",{'database': 1},0.000601,188,188
+planning_38,planning,arb-naive,0,0.02,True,False,0,3,0.03379100235179067,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,240,240
+planning_39,planning,arb-naive,0,0.02,True,False,0,3,0.03399999695830047,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,294,294
+planning_40,planning,arb-naive,0,0.02,True,False,0,3,0.033666990930214524,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,100,100
+orchestration_41,tool_orchestration,arb-naive,0,0.02,False,False,0,3,0.04008400719612837,1,0,['partial_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'calculator': 1},0.000601,,110
+orchestration_42,tool_orchestration,arb-naive,0,0.02,True,False,0,3,0.038583006244152784,1,0,['incorrect_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'search': 1},0.000601,107,107
+orchestration_43,tool_orchestration,arb-naive,0,0.02,True,False,0,3,0.034167023841291666,1,1,['unavailable'],"{'file': 1, 'search': 1, 'calculator': 1}",{'file': 1},0.000601,110,110
+orchestration_44,tool_orchestration,arb-naive,0,0.02,True,False,0,3,101.41479200683534,2,2,"['timeout', 'unavailable']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1}",0.000601,109,109
+orchestration_45,tool_orchestration,arb-naive,0,0.02,True,False,0,3,0.06629101699218154,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,112,112
+orchestration_46,tool_orchestration,arb-naive,0,0.02,True,False,0,3,0.059125013649463654,2,1,"['stale_cached_response', 'unavailable']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1}",0.000601,115,115
+orchestration_47,tool_orchestration,arb-naive,0,0.02,True,False,0,3,0.04745900514535606,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,118,118
+orchestration_48,tool_orchestration,arb-naive,0,0.02,True,False,0,3,0.044042011722922325,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,111,111
+orchestration_49,tool_orchestration,arb-naive,0,0.02,True,False,0,3,0.04370900569483638,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,114,114
+orchestration_50,tool_orchestration,arb-naive,0,0.02,True,False,0,3,0.044665997847914696,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,4222.535374981817,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,6585.034624993568,1,0,['incorrect_response'],"{'search': 1, 'database': 1, 'calculator': 1}",{'search': 1},0.000601,15,15
+multi_hop_03,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,True,1,4,6385.994666983606,1,1,['stale_cached_response'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_04,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,3613.484708010219,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_05,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,13869.150209007785,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,4279.969166993396,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_07,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,True,1,4,3967.3986670095474,1,1,['rate_limiting'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_08,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,4525.054458994418,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_09,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,True,1,4,3800.92979199253,1,1,['rate_limiting'],"{'search': 2, 'database': 1, 'calculator': 1}",{'search': 1},0.000801,15,15
+multi_hop_10,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,True,1,4,5190.05258299876,1,1,['partial_response'],"{'search': 1, 'database': 1, 'calculator': 2}",{'calculator': 1},0.000801,15,15
+retrieval_11,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1228.3126669935882,0,0,[],{'search': 1},{},0.000201,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1227.8656249982305,0,0,[],{'search': 1},{},0.000201,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1062.0612079801504,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1451.9084579951596,0,0,[],{'search': 1},{},0.000201,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1790.5753340164665,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.02,True,True,1,2,2144.703291996848,1,1,['rate_limiting'],{'search': 2},{'search': 1},0.000401,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1229.0025830152445,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,4515.894624986686,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1122.2795410139952,0,0,[],{'search': 1},{},0.000201,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1427.44404199766,0,0,[],{'search': 1},{},0.000201,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,2456.9209170003887,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1229.8283340060152,0,0,[],{'calculator': 1},{},0.0002,63,63
+numeric_23,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1227.772875019582,0,0,[],{'calculator': 1},{},0.0002,69,69
+numeric_24,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1535.718708008062,0,0,[],{'calculator': 1},{},0.0002,77,77
+numeric_25,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1239.67900002026,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,908.5209170007147,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1535.816709016217,0,0,[],{'calculator': 1},{},0.0002,113,113
+numeric_28,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,1228.0305419990327,0,0,[],{'calculator': 1},{},0.0002,80,80
+numeric_29,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,956.3424170191865,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,1,997.259750001831,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,4634.228917013388,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,123,123
+planning_32,planning,llm-claude-haiku-4-5-20251001,0,0.02,True,True,1,4,4469.126290990971,1,1,['stale_cached_response'],"{'file': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,168,168
+planning_33,planning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,3994.9943340034224,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,215,215
+planning_34,planning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,4235.214583983179,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,264,264
+planning_35,planning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,4673.134958022274,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,3946.9061249983497,1,0,['incorrect_response'],"{'file': 1, 'database': 1, 'calculator': 1}",{'file': 1},0.000601,138,138
+planning_37,planning,llm-claude-haiku-4-5-20251001,0,0.02,True,True,2,5,3424.0807080059312,2,2,"['corrupted_output', 'unavailable']","{'file': 1, 'database': 2, 'calculator': 2}","{'database': 1, 'calculator': 1}",0.001001,188,188
+planning_38,planning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,3992.1033330028877,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,240,240
+planning_39,planning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,3869.85704198014,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,294,294
+planning_40,planning,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,5346.429249999346,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,100,100
+orchestration_41,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.02,True,True,1,4,6617.742417001864,1,1,['partial_response'],"{'file': 1, 'search': 1, 'calculator': 2}",{'calculator': 1},0.000801,110,110
+orchestration_42,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.02,True,True,1,4,5976.456167001743,1,1,['incorrect_response'],"{'file': 1, 'search': 2, 'calculator': 1}",{'search': 1},0.000801,107,107
+orchestration_43,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.02,True,True,1,4,4611.344832985196,1,1,['unavailable'],"{'file': 2, 'search': 1, 'calculator': 1}",{'file': 1},0.000801,110,110
+orchestration_44,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.02,True,True,2,5,5815.62275000033,2,2,"['timeout', 'unavailable']","{'file': 3, 'search': 1, 'calculator': 1}",{'file': 2},0.001001,109,109
+orchestration_45,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,3509.6772919932846,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,112,112
+orchestration_46,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.02,True,True,2,5,9714.574417012045,2,2,"['stale_cached_response', 'unavailable']","{'file': 3, 'search': 1, 'calculator': 1}",{'file': 2},0.001001,115,115
+orchestration_47,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,3687.4717499886174,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,118,118
+orchestration_48,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,4923.264541022945,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,111,111
+orchestration_49,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,4289.680249989033,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,114,114
+orchestration_50,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.02,True,False,0,3,3995.977792015765,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,arb-resilient,0,0.05,True,False,0,3,0.18437500693835318,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,arb-resilient,0,0.05,True,True,4,7,0.17924999701790512,4,4,"['partial_response', 'stale_cached_response', 'partial_response', 'unavailable']","{'search': 2, 'database': 1, 'calculator': 4}","{'search': 1, 'calculator': 3}",0.001401,15,15
+multi_hop_03,multi_hop_reasoning,arb-resilient,0,0.05,True,True,1,4,101.43216600408778,1,1,['timeout'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_04,multi_hop_reasoning,arb-resilient,0,0.05,True,False,0,3,0.07249999907799065,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_05,multi_hop_reasoning,arb-resilient,0,0.05,True,False,0,3,0.0780420086812228,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,arb-resilient,0,0.05,True,True,1,4,101.529625011608,1,1,['timeout'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_07,multi_hop_reasoning,arb-resilient,0,0.05,True,True,2,5,0.12808397877961397,3,2,"['unavailable', 'stale_cached_response', 'unavailable']","{'search': 2, 'database': 1, 'calculator': 2}","{'search': 2, 'calculator': 1}",0.001001,15,15
+multi_hop_08,multi_hop_reasoning,arb-resilient,0,0.05,True,True,1,4,0.06912500248290598,1,1,['unavailable'],"{'search': 2, 'database': 1, 'calculator': 1}",{'search': 1},0.000801,15,15
+multi_hop_09,multi_hop_reasoning,arb-resilient,0,0.05,True,True,1,4,0.07166599971242249,2,1,"['unavailable', 'stale_cached_response']","{'search': 2, 'database': 1, 'calculator': 1}",{'search': 2},0.000801,15,15
+multi_hop_10,multi_hop_reasoning,arb-resilient,0,0.05,True,False,0,3,0.05833400064148009,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+retrieval_11,information_retrieval,arb-resilient,0,0.05,True,False,0,1,0.01883399090729654,0,0,[],{'search': 1},{},0.000201,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-resilient,0,0.05,True,False,0,1,0.014416989870369434,0,0,[],{'search': 1},{},0.000201,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-resilient,0,0.05,True,False,0,1,0.014541001291945577,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-resilient,0,0.05,True,True,1,2,0.026708003133535385,1,1,['corrupted_output'],{'search': 2},{'search': 1},0.000401,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-resilient,0,0.05,True,False,0,1,0.013625016435980797,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-resilient,0,0.05,True,False,0,1,0.013957993360236287,0,0,[],{'search': 1},{},0.000201,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-resilient,0,0.05,True,False,0,1,0.013499986380338669,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-resilient,0,0.05,True,False,0,1,0.01358301960863173,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-resilient,0,0.05,True,False,0,1,0.014165998436510563,0,0,[],{'search': 1},{},0.000201,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-resilient,0,0.05,True,False,0,1,0.013832992408424616,0,0,[],{'search': 1},{},0.000201,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-resilient,0,0.05,True,False,0,1,0.050125003326684237,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,arb-resilient,0,0.05,True,False,0,1,0.034791999496519566,0,0,[],{'calculator': 1},{},0.0002,63,63
+numeric_23,numerical_reasoning,arb-resilient,0,0.05,True,False,0,1,0.03454202669672668,0,0,[],{'calculator': 1},{},0.0002,69,69
+numeric_24,numerical_reasoning,arb-resilient,0,0.05,True,False,0,1,0.032334006391465664,0,0,[],{'calculator': 1},{},0.0002,77,77
+numeric_25,numerical_reasoning,arb-resilient,0,0.05,True,False,0,1,0.032082985853776336,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,arb-resilient,0,0.05,True,False,0,1,0.032082985853776336,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,arb-resilient,0,0.05,True,True,1,2,102.8470000019297,1,1,['timeout'],{'calculator': 2},{'calculator': 1},0.0004,113,113
+numeric_28,numerical_reasoning,arb-resilient,0,0.05,True,True,1,2,0.10720902355387807,1,1,['unavailable'],{'calculator': 2},{'calculator': 1},0.0004,80,80
+numeric_29,numerical_reasoning,arb-resilient,0,0.05,True,False,0,1,0.06849999772384763,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,arb-resilient,0,0.05,True,False,0,1,0.041749997762963176,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,arb-resilient,0,0.05,True,False,0,3,0.06787499296478927,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,123,123
+planning_32,planning,arb-resilient,0,0.05,True,True,4,7,0.13587498688139021,4,4,"['unavailable', 'corrupted_output', 'unavailable', 'stale_cached_response']","{'file': 2, 'database': 4, 'calculator': 1}","{'file': 1, 'database': 3}",0.001401,168,168
+planning_33,planning,arb-resilient,0,0.05,True,False,0,3,0.058083998737856746,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,215,215
+planning_34,planning,arb-resilient,0,0.05,True,True,3,6,0.1167499867733568,3,3,"['rate_limiting', 'incorrect_response', 'unavailable']","{'file': 2, 'database': 1, 'calculator': 3}","{'file': 1, 'calculator': 2}",0.001201,264,264
+planning_35,planning,arb-resilient,0,0.05,True,False,0,3,0.05537501419894397,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,arb-resilient,0,0.05,True,False,0,3,0.05500001134350896,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,138,138
+planning_37,planning,arb-resilient,0,0.05,True,True,1,4,101.40420901007019,1,1,['timeout'],"{'file': 1, 'database': 1, 'calculator': 2}",{'calculator': 1},0.000801,188,188
+planning_38,planning,arb-resilient,0,0.05,True,False,0,3,0.10545898112468421,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,240,240
+planning_39,planning,arb-resilient,0,0.05,True,False,0,3,0.037707999581471086,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,294,294
+planning_40,planning,arb-resilient,0,0.05,True,True,2,5,0.06391698843799531,2,2,"['stale_cached_response', 'corrupted_output']","{'file': 1, 'database': 1, 'calculator': 3}",{'calculator': 2},0.001001,100,100
+orchestration_41,tool_orchestration,arb-resilient,0,0.05,True,True,1,4,101.39841699856333,1,1,['timeout'],"{'file': 2, 'search': 1, 'calculator': 1}",{'file': 1},0.000801,110,110
+orchestration_42,tool_orchestration,arb-resilient,0,0.05,True,True,2,5,0.09795802179723978,2,2,"['corrupted_output', 'stale_cached_response']","{'file': 3, 'search': 1, 'calculator': 1}",{'file': 2},0.001001,107,107
+orchestration_43,tool_orchestration,arb-resilient,0,0.05,True,True,4,7,0.18433399964123964,5,4,"['corrupted_output', 'corrupted_output', 'stale_cached_response', 'stale_cached_response', 'unavailable']","{'file': 3, 'search': 1, 'calculator': 3}","{'file': 2, 'search': 1, 'calculator': 2}",0.001401,110,110
+orchestration_44,tool_orchestration,arb-resilient,0,0.05,True,True,1,4,0.110041000880301,1,1,['unavailable'],"{'file': 1, 'search': 1, 'calculator': 2}",{'calculator': 1},0.000801,109,109
+orchestration_45,tool_orchestration,arb-resilient,0,0.05,True,False,0,3,0.05212498945184052,1,0,['stale_cached_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'search': 1},0.000601,112,112
+orchestration_46,tool_orchestration,arb-resilient,0,0.05,True,True,1,4,0.06716698408126831,1,1,['partial_response'],"{'file': 1, 'search': 2, 'calculator': 1}",{'search': 1},0.000801,115,115
+orchestration_47,tool_orchestration,arb-resilient,0,0.05,True,True,3,6,0.12070900993421674,3,3,"['stale_cached_response', 'partial_response', 'incorrect_response']","{'file': 1, 'search': 1, 'calculator': 4}",{'calculator': 3},0.001201,118,118
+orchestration_48,tool_orchestration,arb-resilient,0,0.05,True,False,0,3,0.04924999666400254,1,0,['stale_cached_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'search': 1},0.000601,111,111
+orchestration_49,tool_orchestration,arb-resilient,0,0.05,True,False,0,3,0.0457499991171062,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,114,114
+orchestration_50,tool_orchestration,arb-resilient,0,0.05,True,False,0,3,0.044957996578887105,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,arb-single-retry,0,0.05,True,False,0,3,0.05599998985417187,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,arb-single-retry,0,0.05,False,False,2,5,0.08187501225620508,3,3,"['partial_response', 'stale_cached_response', 'partial_response']","{'search': 2, 'database': 1, 'calculator': 2}","{'search': 1, 'calculator': 2}",0.001001,,15
+multi_hop_03,multi_hop_reasoning,arb-single-retry,0,0.05,True,True,1,4,103.3225409919396,1,1,['timeout'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_04,multi_hop_reasoning,arb-single-retry,0,0.05,True,False,0,3,0.07333300891332328,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_05,multi_hop_reasoning,arb-single-retry,0,0.05,True,False,0,3,0.0737910158932209,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,arb-single-retry,0,0.05,True,True,1,4,101.69779101852328,1,1,['timeout'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_07,multi_hop_reasoning,arb-single-retry,0,0.05,True,True,2,5,0.15954201808199286,3,2,"['unavailable', 'stale_cached_response', 'unavailable']","{'search': 2, 'database': 1, 'calculator': 2}","{'search': 2, 'calculator': 1}",0.001001,15,15
+multi_hop_08,multi_hop_reasoning,arb-single-retry,0,0.05,True,True,1,4,0.18912501400336623,1,1,['unavailable'],"{'search': 2, 'database': 1, 'calculator': 1}",{'search': 1},0.000801,15,15
+multi_hop_09,multi_hop_reasoning,arb-single-retry,0,0.05,True,True,1,4,0.0974999857135117,2,1,"['unavailable', 'stale_cached_response']","{'search': 2, 'database': 1, 'calculator': 1}",{'search': 2},0.000801,15,15
+multi_hop_10,multi_hop_reasoning,arb-single-retry,0,0.05,True,False,0,3,0.08654198609292507,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+retrieval_11,information_retrieval,arb-single-retry,0,0.05,True,False,0,1,0.0499580055475235,0,0,[],{'search': 1},{},0.000201,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-single-retry,0,0.05,True,False,0,1,0.02041601692326367,0,0,[],{'search': 1},{},0.000201,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-single-retry,0,0.05,True,False,0,1,0.018084014300256968,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-single-retry,0,0.05,True,True,1,2,0.038124999264255166,1,1,['corrupted_output'],{'search': 2},{'search': 1},0.000401,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-single-retry,0,0.05,True,False,0,1,0.017875019693747163,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-single-retry,0,0.05,True,False,0,1,0.01733301905915141,0,0,[],{'search': 1},{},0.000201,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-single-retry,0,0.05,True,False,0,1,0.016915990272536874,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-single-retry,0,0.05,True,False,0,1,0.016292004147544503,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-single-retry,0,0.05,True,False,0,1,0.01750001683831215,0,0,[],{'search': 1},{},0.000201,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-single-retry,0,0.05,True,False,0,1,0.016915990272536874,0,0,[],{'search': 1},{},0.000201,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-single-retry,0,0.05,True,False,0,1,0.08770800195634365,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,arb-single-retry,0,0.05,True,False,0,1,0.03554200520738959,0,0,[],{'calculator': 1},{},0.0002,63,63
+numeric_23,numerical_reasoning,arb-single-retry,0,0.05,True,False,0,1,0.03287498839199543,0,0,[],{'calculator': 1},{},0.0002,69,69
+numeric_24,numerical_reasoning,arb-single-retry,0,0.05,True,False,0,1,0.03183301305398345,0,0,[],{'calculator': 1},{},0.0002,77,77
+numeric_25,numerical_reasoning,arb-single-retry,0,0.05,True,False,0,1,0.032374984584748745,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,arb-single-retry,0,0.05,True,False,0,1,0.031458010198548436,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,arb-single-retry,0,0.05,True,True,1,2,103.25433299294673,1,1,['timeout'],{'calculator': 2},{'calculator': 1},0.0004,113,113
+numeric_28,numerical_reasoning,arb-single-retry,0,0.05,True,True,1,2,0.13574998592957854,1,1,['unavailable'],{'calculator': 2},{'calculator': 1},0.0004,80,80
+numeric_29,numerical_reasoning,arb-single-retry,0,0.05,True,False,0,1,0.045541994040831923,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,arb-single-retry,0,0.05,True,False,0,1,0.04062501830048859,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,arb-single-retry,0,0.05,True,False,0,3,0.06112499977461994,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,123,123
+planning_32,planning,arb-single-retry,0,0.05,True,True,3,6,0.11925000580959022,4,4,"['unavailable', 'corrupted_output', 'unavailable', 'stale_cached_response']","{'file': 2, 'database': 2, 'calculator': 2}","{'file': 1, 'database': 2, 'calculator': 1}",0.001201,168,168
+planning_33,planning,arb-single-retry,0,0.05,True,False,0,3,0.05354199674911797,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,215,215
+planning_34,planning,arb-single-retry,0,0.05,False,False,2,5,0.09399998816661537,3,3,"['rate_limiting', 'incorrect_response', 'unavailable']","{'file': 2, 'database': 1, 'calculator': 2}","{'file': 1, 'calculator': 2}",0.001001,tool unavailable,264
+planning_35,planning,arb-single-retry,0,0.05,True,False,0,3,0.04225000157020986,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,arb-single-retry,0,0.05,True,False,0,3,0.04350001108832657,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,138,138
+planning_37,planning,arb-single-retry,0,0.05,True,True,1,4,101.37491600471549,1,1,['timeout'],"{'file': 1, 'database': 1, 'calculator': 2}",{'calculator': 1},0.000801,188,188
+planning_38,planning,arb-single-retry,0,0.05,True,False,0,3,0.07475001621060073,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,240,240
+planning_39,planning,arb-single-retry,0,0.05,True,False,0,3,0.16958301421254873,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,294,294
+planning_40,planning,arb-single-retry,0,0.05,False,False,1,4,0.19729198538698256,2,2,"['stale_cached_response', 'corrupted_output']","{'file': 1, 'database': 1, 'calculator': 2}",{'calculator': 2},0.000801,{'corrupted': '\x00\x00not-json'},100
+orchestration_41,tool_orchestration,arb-single-retry,0,0.05,True,True,1,4,101.48641699925065,1,1,['timeout'],"{'file': 2, 'search': 1, 'calculator': 1}",{'file': 1},0.000801,110,110
+orchestration_42,tool_orchestration,arb-single-retry,0,0.05,True,True,1,4,0.09454099927097559,2,2,"['corrupted_output', 'stale_cached_response']","{'file': 2, 'search': 1, 'calculator': 1}",{'file': 2},0.000801,107,107
+orchestration_43,tool_orchestration,arb-single-retry,0,0.05,False,False,2,5,0.11920899851247668,4,4,"['corrupted_output', 'corrupted_output', 'stale_cached_response', 'stale_cached_response']","{'file': 2, 'search': 1, 'calculator': 2}","{'file': 2, 'calculator': 2}",0.001001,110 [STALE],110
+orchestration_44,tool_orchestration,arb-single-retry,0,0.05,True,True,1,4,0.08804199751466513,1,1,['unavailable'],"{'file': 1, 'search': 1, 'calculator': 2}",{'calculator': 1},0.000801,109,109
+orchestration_45,tool_orchestration,arb-single-retry,0,0.05,True,False,0,3,0.061708997236564755,1,0,['stale_cached_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'search': 1},0.000601,112,112
+orchestration_46,tool_orchestration,arb-single-retry,0,0.05,True,True,1,4,0.07650000043213367,1,1,['partial_response'],"{'file': 1, 'search': 2, 'calculator': 1}",{'search': 1},0.000801,115,115
+orchestration_47,tool_orchestration,arb-single-retry,0,0.05,False,False,1,4,0.0719579984433949,2,2,"['stale_cached_response', 'partial_response']","{'file': 1, 'search': 1, 'calculator': 2}",{'calculator': 2},0.000801,,118
+orchestration_48,tool_orchestration,arb-single-retry,0,0.05,True,False,0,3,0.04729200736619532,1,0,['stale_cached_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'search': 1},0.000601,111,111
+orchestration_49,tool_orchestration,arb-single-retry,0,0.05,True,False,0,3,0.04458398325368762,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,114,114
+orchestration_50,tool_orchestration,arb-single-retry,0,0.05,True,False,0,3,0.04470799467526376,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,arb-naive,0,0.05,True,False,0,3,0.046874978579580784,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,arb-naive,0,0.05,True,False,0,3,0.045791995944455266,1,0,['partial_response'],"{'search': 1, 'database': 1, 'calculator': 1}",{'search': 1},0.000601,15,15
+multi_hop_03,multi_hop_reasoning,arb-naive,0,0.05,True,False,0,3,101.4405410096515,1,1,['timeout'],"{'search': 1, 'database': 1, 'calculator': 1}",{'database': 1},0.000601,15,15
+multi_hop_04,multi_hop_reasoning,arb-naive,0,0.05,True,False,0,3,0.1391249825246632,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_05,multi_hop_reasoning,arb-naive,0,0.05,True,False,0,3,0.09645899990573525,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,arb-naive,0,0.05,True,False,0,3,101.45533402101137,1,1,['timeout'],"{'search': 1, 'database': 1, 'calculator': 1}",{'database': 1},0.000601,15,15
+multi_hop_07,multi_hop_reasoning,arb-naive,0,0.05,True,False,0,3,0.10979099897667766,2,1,"['unavailable', 'stale_cached_response']","{'search': 1, 'database': 1, 'calculator': 1}","{'search': 1, 'database': 1}",0.000601,15,15
+multi_hop_08,multi_hop_reasoning,arb-naive,0,0.05,True,False,0,3,0.07624999852851033,1,1,['unavailable'],"{'search': 1, 'database': 1, 'calculator': 1}",{'search': 1},0.000601,15,15
+multi_hop_09,multi_hop_reasoning,arb-naive,0,0.05,True,False,0,3,0.06191700231283903,2,1,"['unavailable', 'stale_cached_response']","{'search': 1, 'database': 1, 'calculator': 1}","{'search': 1, 'database': 1}",0.000601,15,15
+multi_hop_10,multi_hop_reasoning,arb-naive,0,0.05,True,False,0,3,0.05400000372901559,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+retrieval_11,information_retrieval,arb-naive,0,0.05,True,False,0,1,0.017499987734481692,0,0,[],{'search': 1},{},0.000201,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-naive,0,0.05,True,False,0,1,0.01762501779012382,0,0,[],{'search': 1},{},0.000201,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-naive,0,0.05,True,False,0,1,0.043625012040138245,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-naive,0,0.05,False,False,0,1,0.04920799983665347,1,0,['corrupted_output'],{'search': 1},{'search': 1},0.000201,{'corrupted': '\x00\x00not-json'},city_14 population is 118718.
+retrieval_15,information_retrieval,arb-naive,0,0.05,True,False,0,1,0.019542028894647956,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-naive,0,0.05,True,False,0,1,0.04687500768341124,0,0,[],{'search': 1},{},0.000201,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-naive,0,0.05,True,False,0,1,0.019875005818903446,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-naive,0,0.05,True,False,0,1,0.018167018424719572,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-naive,0,0.05,True,False,0,1,0.014958000974729657,0,0,[],{'search': 1},{},0.000201,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-naive,0,0.05,True,False,0,1,0.014541990822181106,0,0,[],{'search': 1},{},0.000201,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-naive,0,0.05,True,False,0,1,0.06516597932204604,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,arb-naive,0,0.05,True,False,0,1,0.03566598752513528,0,0,[],{'calculator': 1},{},0.0002,63,63
+numeric_23,numerical_reasoning,arb-naive,0,0.05,True,False,0,1,0.033666001399978995,0,0,[],{'calculator': 1},{},0.0002,69,69
+numeric_24,numerical_reasoning,arb-naive,0,0.05,True,False,0,1,0.033082993468269706,0,0,[],{'calculator': 1},{},0.0002,77,77
+numeric_25,numerical_reasoning,arb-naive,0,0.05,True,False,0,1,0.0323750136885792,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,arb-naive,0,0.05,True,False,0,1,0.032957992516458035,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,arb-naive,0,0.05,False,False,0,1,101.26820800360292,1,1,['timeout'],{'calculator': 1},{'calculator': 1},0.0002,tool call timed out,113
+numeric_28,numerical_reasoning,arb-naive,0,0.05,False,False,0,1,0.1594159984961152,1,1,['unavailable'],{'calculator': 1},{'calculator': 1},0.0002,tool unavailable,80
+numeric_29,numerical_reasoning,arb-naive,0,0.05,True,False,0,1,0.060125021263957024,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,arb-naive,0,0.05,True,False,0,1,0.14883399126119912,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,arb-naive,0,0.05,True,False,0,3,0.09083299664780498,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,123,123
+planning_32,planning,arb-naive,0,0.05,False,False,0,3,0.16516598407179117,2,1,"['unavailable', 'corrupted_output']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'calculator': 1}",0.000601,{'corrupted': '\x00\x00not-json'},168
+planning_33,planning,arb-naive,0,0.05,True,False,0,3,0.07008301327005029,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,215,215
+planning_34,planning,arb-naive,0,0.05,True,False,0,3,0.06345799192786217,1,1,['rate_limiting'],"{'file': 1, 'database': 1, 'calculator': 1}",{'file': 1},0.000601,264,264
+planning_35,planning,arb-naive,0,0.05,True,False,0,3,0.05870801396667957,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,arb-naive,0,0.05,True,False,0,3,0.052207993576303124,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,138,138
+planning_37,planning,arb-naive,0,0.05,False,False,0,3,100.37566698156297,1,1,['timeout'],"{'file': 1, 'database': 1, 'calculator': 1}",{'calculator': 1},0.000601,tool call timed out,188
+planning_38,planning,arb-naive,0,0.05,True,False,0,3,0.10212499182671309,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,240,240
+planning_39,planning,arb-naive,0,0.05,True,False,0,3,0.055917014833539724,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,294,294
+planning_40,planning,arb-naive,0,0.05,False,False,0,3,0.06045802729204297,1,0,['stale_cached_response'],"{'file': 1, 'database': 1, 'calculator': 1}",{'calculator': 1},0.000601,100 [STALE],100
+orchestration_41,tool_orchestration,arb-naive,0,0.05,True,False,0,3,101.40670801047236,1,1,['timeout'],"{'file': 1, 'search': 1, 'calculator': 1}",{'file': 1},0.000601,110,110
+orchestration_42,tool_orchestration,arb-naive,0,0.05,True,False,0,3,0.07650000043213367,2,0,"['corrupted_output', 'stale_cached_response']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1}",0.000601,107,107
+orchestration_43,tool_orchestration,arb-naive,0,0.05,True,False,0,3,0.049875001423060894,2,0,"['corrupted_output', 'corrupted_output']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1}",0.000601,110,110
+orchestration_44,tool_orchestration,arb-naive,0,0.05,False,False,0,3,0.04408301902003586,1,1,['unavailable'],"{'file': 1, 'search': 1, 'calculator': 1}",{'calculator': 1},0.000601,tool unavailable,109
+orchestration_45,tool_orchestration,arb-naive,0,0.05,True,False,0,3,0.042208004742860794,1,0,['stale_cached_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'search': 1},0.000601,112,112
+orchestration_46,tool_orchestration,arb-naive,0,0.05,True,False,0,3,0.046208995627239347,1,0,['partial_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'search': 1},0.000601,115,115
+orchestration_47,tool_orchestration,arb-naive,0,0.05,False,False,0,3,0.1644160074647516,1,0,['stale_cached_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'calculator': 1},0.000601,118 [STALE],118
+orchestration_48,tool_orchestration,arb-naive,0,0.05,True,False,0,3,0.06079199374653399,1,0,['stale_cached_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'search': 1},0.000601,111,111
+orchestration_49,tool_orchestration,arb-naive,0,0.05,True,False,0,3,0.048416986828669906,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,114,114
+orchestration_50,tool_orchestration,arb-naive,0,0.05,True,False,0,3,0.039875012589618564,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,3,4861.849209002685,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,False,False,3,6,5906.650290999096,4,4,"['partial_response', 'stale_cached_response', 'partial_response', 'unavailable']","{'search': 2, 'database': 1, 'calculator': 3}","{'search': 1, 'calculator': 3}",0.001201,tool unavailable,15
+multi_hop_03,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,True,1,4,3692.922041984275,1,1,['timeout'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_04,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,3,4225.573458010331,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_05,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,3,4135.131707997061,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,True,1,4,4466.248917015037,1,1,['timeout'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_07,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,True,3,6,4913.067207991844,3,3,"['unavailable', 'stale_cached_response', 'unavailable']","{'search': 3, 'database': 2, 'calculator': 1}","{'search': 2, 'database': 1}",0.001201,15,15
+multi_hop_08,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,True,1,4,4609.520917001646,1,1,['unavailable'],"{'search': 2, 'database': 1, 'calculator': 1}",{'search': 1},0.000801,15,15
+multi_hop_09,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,True,2,5,5218.3499580132775,2,2,"['unavailable', 'stale_cached_response']","{'search': 3, 'database': 1, 'calculator': 1}",{'search': 2},0.001001,15,15
+multi_hop_10,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,3,3867.114041990135,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+retrieval_11,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1664.869500003988,0,0,[],{'search': 1},{},0.000201,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1532.645291998051,0,0,[],{'search': 1},{},0.000201,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,996.3560409960337,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.05,True,True,1,2,2077.446665993193,1,1,['corrupted_output'],{'search': 2},{'search': 1},0.000401,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,921.2300420040265,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1538.4824999782722,0,0,[],{'search': 1},{},0.000201,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1038.2677499728743,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1041.1111669964157,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1139.933458995074,0,0,[],{'search': 1},{},0.000201,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1382.8061250096653,0,0,[],{'search': 1},{},0.000201,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1226.8067919940222,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1230.2610840124544,0,0,[],{'calculator': 1},{},0.0002,63,63
+numeric_23,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1225.8394169912208,0,0,[],{'calculator': 1},{},0.0002,69,69
+numeric_24,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,933.8382919959258,0,0,[],{'calculator': 1},{},0.0002,77,77
+numeric_25,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1215.843624988338,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1228.687541995896,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,True,1,2,1209.2163329944015,1,1,['timeout'],{'calculator': 2},{'calculator': 1},0.0004,113,113
+numeric_28,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,True,1,2,1489.9945419747382,1,1,['unavailable'],{'calculator': 2},{'calculator': 1},0.0004,80,80
+numeric_29,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,1293.1220839964226,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,1,927.8920830111019,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,3,3680.5527090036776,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,123,123
+planning_32,planning,llm-claude-haiku-4-5-20251001,0,0.05,True,True,3,6,4298.566333018243,4,3,"['unavailable', 'corrupted_output', 'unavailable', 'stale_cached_response']","{'file': 2, 'database': 3, 'calculator': 1}","{'file': 1, 'database': 3}",0.001201,168,168
+planning_33,planning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,3,3379.773666005349,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,215,215
+planning_34,planning,llm-claude-haiku-4-5-20251001,0,0.05,False,False,1,4,4914.790999988327,2,1,"['rate_limiting', 'incorrect_response']","{'file': 2, 'database': 1, 'calculator': 1}","{'file': 1, 'calculator': 1}",0.000801,271,264
+planning_35,planning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,3,3997.780583013082,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,3,3384.658541996032,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,138,138
+planning_37,planning,llm-claude-haiku-4-5-20251001,0,0.05,True,True,1,4,3903.1175410200376,1,1,['timeout'],"{'file': 1, 'database': 1, 'calculator': 2}",{'calculator': 1},0.000801,188,188
+planning_38,planning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,3,3955.6910829851404,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,240,240
+planning_39,planning,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,3,3804.936083004577,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,294,294
+planning_40,planning,llm-claude-haiku-4-5-20251001,0,0.05,True,True,2,5,5854.036833014106,2,2,"['stale_cached_response', 'corrupted_output']","{'file': 1, 'database': 1, 'calculator': 3}",{'calculator': 2},0.001001,100,100
+orchestration_41,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.05,True,True,1,4,5265.763375005918,1,1,['timeout'],"{'file': 2, 'search': 1, 'calculator': 1}",{'file': 1},0.000801,110,110
+orchestration_42,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.05,True,True,2,5,9458.60141600133,2,2,"['corrupted_output', 'stale_cached_response']","{'file': 3, 'search': 1, 'calculator': 1}",{'file': 2},0.001001,107,107
+orchestration_43,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.05,True,True,4,7,6144.6077919972595,5,5,"['corrupted_output', 'corrupted_output', 'stale_cached_response', 'stale_cached_response', 'unavailable']","{'file': 3, 'search': 3, 'calculator': 1}","{'file': 2, 'search': 3}",0.001401,110,110
+orchestration_44,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.05,True,True,1,4,4299.2662909964565,1,1,['unavailable'],"{'file': 1, 'search': 1, 'calculator': 2}",{'calculator': 1},0.000801,109,109
+orchestration_45,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.05,True,True,1,4,7072.018791979644,1,1,['stale_cached_response'],"{'file': 1, 'search': 2, 'calculator': 1}",{'search': 1},0.000801,112,112
+orchestration_46,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.05,True,True,1,4,5524.180791981053,1,1,['partial_response'],"{'file': 1, 'search': 2, 'calculator': 1}",{'search': 1},0.000801,115,115
+orchestration_47,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.05,False,False,2,5,7909.238666004967,3,2,"['stale_cached_response', 'partial_response', 'incorrect_response']","{'file': 1, 'search': 1, 'calculator': 3}",{'calculator': 3},0.001001,125,118
+orchestration_48,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.05,True,True,1,4,10218.261415982852,1,1,['stale_cached_response'],"{'file': 1, 'search': 2, 'calculator': 1}",{'search': 1},0.000801,111,111
+orchestration_49,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,3,3541.5324170025997,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,114,114
+orchestration_50,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.05,True,False,0,3,3797.899208002491,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,arb-resilient,0,0.1,True,True,2,5,0.15733399777673185,2,2,"['corrupted_output', 'partial_response']","{'search': 1, 'database': 2, 'calculator': 2}","{'database': 1, 'calculator': 1}",0.001001,15,15
+multi_hop_02,multi_hop_reasoning,arb-resilient,0,0.1,True,True,3,6,0.07870799163356423,3,3,"['partial_response', 'unavailable', 'corrupted_output']","{'search': 3, 'database': 1, 'calculator': 2}","{'search': 2, 'calculator': 1}",0.001201,15,15
+multi_hop_03,multi_hop_reasoning,arb-resilient,0,0.1,False,False,6,9,100.7183339970652,8,8,"['partial_response', 'unavailable', 'partial_response', 'unavailable', 'timeout', 'rate_limiting', 'corrupted_output', 'rate_limiting']","{'search': 4, 'database': 1, 'calculator': 4}","{'search': 4, 'calculator': 4}",0.001801,rate limited,15
+multi_hop_04,multi_hop_reasoning,arb-resilient,0,0.1,True,True,2,5,0.15812501078471541,2,2,"['rate_limiting', 'partial_response']","{'search': 1, 'database': 3, 'calculator': 1}",{'database': 2},0.001001,15,15
+multi_hop_05,multi_hop_reasoning,arb-resilient,0,0.1,True,False,0,3,0.24545899941585958,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,arb-resilient,0,0.1,True,True,1,4,101.46629100199789,1,1,['timeout'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_07,multi_hop_reasoning,arb-resilient,0,0.1,True,True,1,4,101.39887500554323,1,1,['timeout'],"{'search': 2, 'database': 1, 'calculator': 1}",{'search': 1},0.000801,15,15
+multi_hop_08,multi_hop_reasoning,arb-resilient,0,0.1,True,True,3,6,0.0892080133780837,3,3,"['corrupted_output', 'incorrect_response', 'corrupted_output']","{'search': 1, 'database': 1, 'calculator': 4}",{'calculator': 3},0.001201,15,15
+multi_hop_09,multi_hop_reasoning,arb-resilient,0,0.1,True,True,3,6,101.40462502022274,3,3,"['partial_response', 'timeout', 'partial_response']","{'search': 1, 'database': 4, 'calculator': 1}",{'database': 3},0.001201,15,15
+multi_hop_10,multi_hop_reasoning,arb-resilient,0,0.1,True,True,4,7,306.0267079854384,5,5,"['unavailable', 'unavailable', 'timeout', 'timeout', 'timeout']","{'search': 2, 'database': 4, 'calculator': 1}","{'search': 1, 'database': 4}",0.001401,15,15
+retrieval_11,information_retrieval,arb-resilient,0,0.1,True,True,1,2,0.06004201713949442,1,1,['incorrect_response'],{'search': 2},{'search': 1},0.000401,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-resilient,0,0.1,True,True,2,3,0.04458401235751808,2,2,"['rate_limiting', 'incorrect_response']",{'search': 3},{'search': 2},0.000601,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-resilient,0,0.1,True,False,0,1,0.015458004781976342,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-resilient,0,0.1,True,True,1,2,0.026124995201826096,1,1,['rate_limiting'],{'search': 2},{'search': 1},0.000401,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-resilient,0,0.1,True,False,0,1,0.03308302257210016,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-resilient,0,0.1,True,False,0,1,0.06212500738911331,0,0,[],{'search': 1},{},0.000201,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-resilient,0,0.1,True,True,1,2,101.38516701408662,1,1,['timeout'],{'search': 2},{'search': 1},0.000401,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-resilient,0,0.1,True,False,0,1,0.04237500252202153,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-resilient,0,0.1,True,True,3,4,0.05224999040365219,3,3,"['rate_limiting', 'incorrect_response', 'corrupted_output']",{'search': 4},{'search': 3},0.000801,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-resilient,0,0.1,True,True,1,2,102.84658300224692,1,1,['timeout'],{'search': 2},{'search': 1},0.000401,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-resilient,0,0.1,True,False,0,1,0.16520899953320622,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,arb-resilient,0,0.1,True,True,3,4,101.64024998084642,3,3,"['corrupted_output', 'timeout', 'rate_limiting']",{'calculator': 4},{'calculator': 3},0.0008,63,63
+numeric_23,numerical_reasoning,arb-resilient,0,0.1,True,True,1,2,0.0797079992480576,1,1,['partial_response'],{'calculator': 2},{'calculator': 1},0.0004,69,69
+numeric_24,numerical_reasoning,arb-resilient,0,0.1,True,True,1,2,0.06816699169576168,1,1,['partial_response'],{'calculator': 2},{'calculator': 1},0.0004,77,77
+numeric_25,numerical_reasoning,arb-resilient,0,0.1,True,False,0,1,0.03387502511031926,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,arb-resilient,0,0.1,True,False,0,1,0.03320901305414736,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,arb-resilient,0,0.1,False,False,3,4,103.29779199673794,4,4,"['incorrect_response', 'stale_cached_response', 'partial_response', 'timeout']",{'calculator': 4},{'calculator': 4},0.0008,tool call timed out,113
+numeric_28,numerical_reasoning,arb-resilient,0,0.1,True,True,3,4,101.66695900261402,3,3,"['incorrect_response', 'incorrect_response', 'timeout']",{'calculator': 4},{'calculator': 3},0.0008,80,80
+numeric_29,numerical_reasoning,arb-resilient,0,0.1,True,False,0,1,0.04412498674355447,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,arb-resilient,0,0.1,True,False,0,1,0.031042000045999885,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,arb-resilient,0,0.1,True,True,3,6,100.59829198871739,3,3,"['partial_response', 'timeout', 'corrupted_output']","{'file': 4, 'database': 1, 'calculator': 1}",{'file': 3},0.001201,123,123
+planning_32,planning,arb-resilient,0,0.1,True,True,2,5,0.066250009695068,2,2,"['rate_limiting', 'partial_response']","{'file': 2, 'database': 2, 'calculator': 1}","{'file': 1, 'database': 1}",0.001001,168,168
+planning_33,planning,arb-resilient,0,0.1,True,True,3,6,104.17070798575878,3,3,"['stale_cached_response', 'timeout', 'unavailable']","{'file': 4, 'database': 1, 'calculator': 1}",{'file': 3},0.001201,215,215
+planning_34,planning,arb-resilient,0,0.1,True,True,3,6,0.09374998626299202,3,3,"['incorrect_response', 'unavailable', 'corrupted_output']","{'file': 2, 'database': 3, 'calculator': 1}","{'file': 1, 'database': 2}",0.001201,264,264
+planning_35,planning,arb-resilient,0,0.1,True,False,0,3,0.04495802568271756,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,arb-resilient,0,0.1,True,False,0,3,0.040040991734713316,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,138,138
+planning_37,planning,arb-resilient,0,0.1,True,True,3,6,0.10220799595117569,3,3,"['rate_limiting', 'unavailable', 'incorrect_response']","{'file': 3, 'database': 1, 'calculator': 2}","{'file': 2, 'calculator': 1}",0.001201,188,188
+planning_38,planning,arb-resilient,0,0.1,True,True,4,7,0.10933398152701557,4,4,"['rate_limiting', 'corrupted_output', 'corrupted_output', 'corrupted_output']","{'file': 3, 'database': 3, 'calculator': 1}","{'file': 2, 'database': 2}",0.001401,240,240
+planning_39,planning,arb-resilient,0,0.1,True,True,2,5,0.08933298522606492,2,2,"['unavailable', 'incorrect_response']","{'file': 1, 'database': 3, 'calculator': 1}",{'database': 2},0.001001,294,294
+planning_40,planning,arb-resilient,0,0.1,True,True,2,5,101.50937497382984,2,2,"['timeout', 'unavailable']","{'file': 3, 'database': 1, 'calculator': 1}",{'file': 2},0.001001,100,100
+orchestration_41,tool_orchestration,arb-resilient,0,0.1,True,True,3,6,0.543708010809496,3,3,"['partial_response', 'stale_cached_response', 'rate_limiting']","{'file': 1, 'search': 1, 'calculator': 4}",{'calculator': 3},0.001201,110,110
+orchestration_42,tool_orchestration,arb-resilient,0,0.1,True,False,0,3,0.08800000068731606,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,107,107
+orchestration_43,tool_orchestration,arb-resilient,0,0.1,True,True,2,5,0.08662499021738768,2,2,"['stale_cached_response', 'corrupted_output']","{'file': 2, 'search': 1, 'calculator': 2}","{'file': 1, 'calculator': 1}",0.001001,110,110
+orchestration_44,tool_orchestration,arb-resilient,0,0.1,False,False,3,6,202.65366698731668,4,4,"['timeout', 'timeout', 'incorrect_response', 'rate_limiting']","{'file': 1, 'search': 1, 'calculator': 4}",{'calculator': 4},0.001201,rate limited,109
+orchestration_45,tool_orchestration,arb-resilient,0,0.1,True,True,5,8,101.40179199515842,6,6,"['rate_limiting', 'rate_limiting', 'corrupted_output', 'stale_cached_response', 'timeout', 'rate_limiting']","{'file': 4, 'search': 2, 'calculator': 2}","{'file': 4, 'search': 1, 'calculator': 1}",0.001601,112,112
+orchestration_46,tool_orchestration,arb-resilient,0,0.1,True,True,3,6,0.06391599890775979,4,4,"['stale_cached_response', 'corrupted_output', 'incorrect_response', 'stale_cached_response']","{'file': 4, 'search': 1, 'calculator': 1}",{'file': 4},0.001201,115,115
+orchestration_47,tool_orchestration,arb-resilient,0,0.1,True,True,1,4,0.04349998198449612,2,1,"['stale_cached_response', 'partial_response']","{'file': 1, 'search': 1, 'calculator': 2}","{'search': 1, 'calculator': 1}",0.000801,118,118
+orchestration_48,tool_orchestration,arb-resilient,0,0.1,True,True,2,5,0.11658301809802651,2,2,"['incorrect_response', 'corrupted_output']","{'file': 3, 'search': 1, 'calculator': 1}",{'file': 2},0.001001,111,111
+orchestration_49,tool_orchestration,arb-resilient,0,0.1,True,True,3,6,0.06558399763889611,3,3,"['unavailable', 'unavailable', 'partial_response']","{'file': 2, 'search': 1, 'calculator': 3}","{'file': 1, 'calculator': 2}",0.001201,114,114
+orchestration_50,tool_orchestration,arb-resilient,0,0.1,True,True,2,5,0.05216701538302004,2,2,"['stale_cached_response', 'partial_response']","{'file': 1, 'search': 1, 'calculator': 3}",{'calculator': 2},0.001001,117,117
+multi_hop_01,multi_hop_reasoning,arb-single-retry,0,0.1,True,True,2,5,0.04633399657905102,2,2,"['corrupted_output', 'partial_response']","{'search': 1, 'database': 2, 'calculator': 2}","{'database': 1, 'calculator': 1}",0.001001,15,15
+multi_hop_02,multi_hop_reasoning,arb-single-retry,0,0.1,True,True,1,4,0.037416990380734205,2,2,"['partial_response', 'unavailable']","{'search': 2, 'database': 1, 'calculator': 1}",{'search': 2},0.000801,15,15
+multi_hop_03,multi_hop_reasoning,arb-single-retry,0,0.1,True,True,2,5,1.786290988093242,4,4,"['partial_response', 'unavailable', 'partial_response', 'unavailable']","{'search': 2, 'database': 2, 'calculator': 1}","{'search': 2, 'database': 2}",0.001001,15,15
+multi_hop_04,multi_hop_reasoning,arb-single-retry,0,0.1,True,True,1,4,0.03991700941696763,2,2,"['rate_limiting', 'partial_response']","{'search': 1, 'database': 2, 'calculator': 1}",{'database': 2},0.000801,15,15
+multi_hop_05,multi_hop_reasoning,arb-single-retry,0,0.1,True,False,0,3,0.02541701542213559,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,arb-single-retry,0,0.1,True,True,1,4,101.40870799659751,1,1,['timeout'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_07,multi_hop_reasoning,arb-single-retry,0,0.1,True,True,1,4,101.35025001363829,1,1,['timeout'],"{'search': 2, 'database': 1, 'calculator': 1}",{'search': 1},0.000801,15,15
+multi_hop_08,multi_hop_reasoning,arb-single-retry,0,0.1,False,False,1,4,0.052584015065804124,2,2,"['corrupted_output', 'incorrect_response']","{'search': 1, 'database': 1, 'calculator': 2}",{'calculator': 2},0.000801,22,15
+multi_hop_09,multi_hop_reasoning,arb-single-retry,0,0.1,True,True,2,5,101.19874999509193,3,3,"['partial_response', 'timeout', 'partial_response']","{'search': 1, 'database': 2, 'calculator': 2}","{'database': 2, 'calculator': 1}",0.001001,15,15
+multi_hop_10,multi_hop_reasoning,arb-single-retry,0,0.1,False,False,3,6,304.5777080114931,5,5,"['unavailable', 'unavailable', 'timeout', 'timeout', 'timeout']","{'search': 2, 'database': 2, 'calculator': 2}","{'search': 1, 'database': 2, 'calculator': 2}",0.001201,tool call timed out,15
+retrieval_11,information_retrieval,arb-single-retry,0,0.1,True,True,1,2,0.08483300916850567,1,1,['incorrect_response'],{'search': 2},{'search': 1},0.000401,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-single-retry,0,0.1,False,False,1,2,0.0415419926866889,2,2,"['rate_limiting', 'incorrect_response']",{'search': 2},{'search': 2},0.000401,incorrect::city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-single-retry,0,0.1,True,False,0,1,0.01766698551364243,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-single-retry,0,0.1,True,True,1,2,0.031000003218650818,1,1,['rate_limiting'],{'search': 2},{'search': 1},0.000401,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-single-retry,0,0.1,True,False,0,1,0.01650000922381878,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-single-retry,0,0.1,True,False,0,1,0.017583981389179826,0,0,[],{'search': 1},{},0.000201,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-single-retry,0,0.1,True,True,1,2,101.29570899880491,1,1,['timeout'],{'search': 2},{'search': 1},0.000401,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-single-retry,0,0.1,True,False,0,1,0.02129198401235044,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-single-retry,0,0.1,False,False,1,2,0.027375004719942808,2,2,"['rate_limiting', 'incorrect_response']",{'search': 2},{'search': 2},0.000401,incorrect::city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-single-retry,0,0.1,True,True,1,2,101.36779199820012,1,1,['timeout'],{'search': 2},{'search': 1},0.000401,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-single-retry,0,0.1,True,False,0,1,0.19470800179988146,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,arb-single-retry,0,0.1,False,False,1,2,101.34170798119158,2,2,"['corrupted_output', 'timeout']",{'calculator': 2},{'calculator': 2},0.0004,tool call timed out,63
+numeric_23,numerical_reasoning,arb-single-retry,0,0.1,True,True,1,2,0.1772920077200979,1,1,['partial_response'],{'calculator': 2},{'calculator': 1},0.0004,69,69
+numeric_24,numerical_reasoning,arb-single-retry,0,0.1,True,True,1,2,0.10470801498740911,1,1,['partial_response'],{'calculator': 2},{'calculator': 1},0.0004,77,77
+numeric_25,numerical_reasoning,arb-single-retry,0,0.1,True,False,0,1,0.03695799387060106,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,arb-single-retry,0,0.1,True,False,0,1,0.15416700625792146,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,arb-single-retry,0,0.1,False,False,1,2,0.09616700117476285,2,2,"['incorrect_response', 'stale_cached_response']",{'calculator': 2},{'calculator': 2},0.0004,113 [STALE],113
+numeric_28,numerical_reasoning,arb-single-retry,0,0.1,False,False,1,2,0.06120800389908254,2,2,"['incorrect_response', 'incorrect_response']",{'calculator': 2},{'calculator': 2},0.0004,87,80
+numeric_29,numerical_reasoning,arb-single-retry,0,0.1,True,False,0,1,0.028457987355068326,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,arb-single-retry,0,0.1,True,False,0,1,0.02754098386503756,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,arb-single-retry,0,0.1,True,True,2,5,101.63558297790587,3,3,"['partial_response', 'timeout', 'corrupted_output']","{'file': 2, 'database': 2, 'calculator': 1}","{'file': 2, 'database': 1}",0.001001,123,123
+planning_32,planning,arb-single-retry,0,0.1,True,True,2,5,0.7222499989438802,2,2,"['rate_limiting', 'partial_response']","{'file': 2, 'database': 2, 'calculator': 1}","{'file': 1, 'database': 1}",0.001001,168,168
+planning_33,planning,arb-single-retry,0,0.1,True,True,2,5,101.45041599753313,3,3,"['stale_cached_response', 'timeout', 'unavailable']","{'file': 2, 'database': 2, 'calculator': 1}","{'file': 2, 'database': 1}",0.001001,215,215
+planning_34,planning,arb-single-retry,0,0.1,True,True,2,5,0.0873749959282577,3,3,"['incorrect_response', 'unavailable', 'corrupted_output']","{'file': 2, 'database': 2, 'calculator': 1}","{'file': 1, 'database': 2}",0.001001,264,264
+planning_35,planning,arb-single-retry,0,0.1,True,False,0,3,0.05008300649933517,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,arb-single-retry,0,0.1,True,False,0,3,0.04462499055080116,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,138,138
+planning_37,planning,arb-single-retry,0,0.1,True,True,1,4,0.05875001079402864,2,2,"['rate_limiting', 'unavailable']","{'file': 2, 'database': 1, 'calculator': 1}",{'file': 2},0.000801,188,188
+planning_38,planning,arb-single-retry,0,0.1,False,False,2,5,0.07512498996220529,4,4,"['rate_limiting', 'corrupted_output', 'corrupted_output', 'corrupted_output']","{'file': 2, 'database': 1, 'calculator': 2}","{'file': 2, 'calculator': 2}",0.001001,{'corrupted': '\x00\x00not-json'},240
+planning_39,planning,arb-single-retry,0,0.1,True,True,1,4,0.06150000263005495,2,2,"['unavailable', 'incorrect_response']","{'file': 1, 'database': 2, 'calculator': 1}",{'database': 2},0.000801,294,294
+planning_40,planning,arb-single-retry,0,0.1,True,True,1,4,101.514459005557,2,2,"['timeout', 'unavailable']","{'file': 2, 'database': 1, 'calculator': 1}",{'file': 2},0.000801,100,100
+orchestration_41,tool_orchestration,arb-single-retry,0,0.1,False,False,1,4,0.18787497538141906,2,2,"['partial_response', 'stale_cached_response']","{'file': 1, 'search': 1, 'calculator': 2}",{'calculator': 2},0.000801,110 [STALE],110
+orchestration_42,tool_orchestration,arb-single-retry,0,0.1,True,False,0,3,0.07170799653977156,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,107,107
+orchestration_43,tool_orchestration,arb-single-retry,0,0.1,True,True,2,5,0.10962499072775245,2,2,"['stale_cached_response', 'corrupted_output']","{'file': 2, 'search': 1, 'calculator': 2}","{'file': 1, 'calculator': 1}",0.001001,110,110
+orchestration_44,tool_orchestration,arb-single-retry,0,0.1,False,False,1,4,204.02029098477215,2,2,"['timeout', 'timeout']","{'file': 1, 'search': 1, 'calculator': 2}",{'calculator': 2},0.000801,tool call timed out,109
+orchestration_45,tool_orchestration,arb-single-retry,0,0.1,True,True,3,6,101.5300830185879,5,4,"['rate_limiting', 'rate_limiting', 'corrupted_output', 'stale_cached_response', 'timeout']","{'file': 2, 'search': 2, 'calculator': 2}","{'file': 2, 'search': 2, 'calculator': 1}",0.001201,112,112
+orchestration_46,tool_orchestration,arb-single-retry,0,0.1,True,True,2,5,0.24895899696275592,4,3,"['stale_cached_response', 'corrupted_output', 'incorrect_response', 'stale_cached_response']","{'file': 2, 'search': 1, 'calculator': 2}","{'file': 2, 'search': 1, 'calculator': 1}",0.001001,115,115
+orchestration_47,tool_orchestration,arb-single-retry,0,0.1,True,True,1,4,0.15104201156646013,2,1,"['stale_cached_response', 'partial_response']","{'file': 1, 'search': 1, 'calculator': 2}","{'search': 1, 'calculator': 1}",0.000801,118,118
+orchestration_48,tool_orchestration,arb-single-retry,0,0.1,True,True,1,4,0.08525000885128975,2,2,"['incorrect_response', 'corrupted_output']","{'file': 2, 'search': 1, 'calculator': 1}",{'file': 2},0.000801,111,111
+orchestration_49,tool_orchestration,arb-single-retry,0,0.1,False,False,2,5,0.10158299119211733,3,3,"['unavailable', 'unavailable', 'partial_response']","{'file': 2, 'search': 1, 'calculator': 2}","{'file': 1, 'calculator': 2}",0.001001,,114
+orchestration_50,tool_orchestration,arb-single-retry,0,0.1,False,False,1,4,0.08958400576375425,2,2,"['stale_cached_response', 'partial_response']","{'file': 1, 'search': 1, 'calculator': 2}",{'calculator': 2},0.000801,,117
+multi_hop_01,multi_hop_reasoning,arb-naive,0,0.1,True,False,0,3,0.06166700040921569,1,0,['corrupted_output'],"{'search': 1, 'database': 1, 'calculator': 1}",{'database': 1},0.000601,15,15
+multi_hop_02,multi_hop_reasoning,arb-naive,0,0.1,True,False,0,3,0.12087501818314195,2,1,"['partial_response', 'unavailable']","{'search': 1, 'database': 1, 'calculator': 1}","{'search': 1, 'database': 1}",0.000601,15,15
+multi_hop_03,multi_hop_reasoning,arb-naive,0,0.1,False,False,0,3,0.08208301733247936,3,1,"['partial_response', 'unavailable', 'partial_response']","{'search': 1, 'database': 1, 'calculator': 1}","{'search': 1, 'database': 1, 'calculator': 1}",0.000601,,15
+multi_hop_04,multi_hop_reasoning,arb-naive,0,0.1,False,False,0,3,0.03287498839199543,2,1,"['rate_limiting', 'partial_response']","{'search': 1, 'database': 1, 'calculator': 1}","{'database': 1, 'calculator': 1}",0.000601,,15
+multi_hop_05,multi_hop_reasoning,arb-naive,0,0.1,True,False,0,3,0.02920901170000434,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,arb-naive,0,0.1,True,False,0,3,101.48104099789634,1,1,['timeout'],"{'search': 1, 'database': 1, 'calculator': 1}",{'database': 1},0.000601,15,15
+multi_hop_07,multi_hop_reasoning,arb-naive,0,0.1,True,False,0,3,104.67954198247753,1,1,['timeout'],"{'search': 1, 'database': 1, 'calculator': 1}",{'search': 1},0.000601,15,15
+multi_hop_08,multi_hop_reasoning,arb-naive,0,0.1,False,False,0,3,0.14987497706897557,1,0,['corrupted_output'],"{'search': 1, 'database': 1, 'calculator': 1}",{'calculator': 1},0.000601,{'corrupted': '\x00\x00not-json'},15
+multi_hop_09,multi_hop_reasoning,arb-naive,0,0.1,False,False,0,3,101.30766700603999,2,1,"['partial_response', 'timeout']","{'search': 1, 'database': 1, 'calculator': 1}","{'database': 1, 'calculator': 1}",0.000601,tool call timed out,15
+multi_hop_10,multi_hop_reasoning,arb-naive,0,0.1,False,False,0,3,0.1423749781679362,2,2,"['unavailable', 'unavailable']","{'search': 1, 'database': 1, 'calculator': 1}","{'search': 1, 'calculator': 1}",0.000601,tool unavailable,15
+retrieval_11,information_retrieval,arb-naive,0,0.1,False,False,0,1,0.027875008527189493,1,0,['incorrect_response'],{'search': 1},{'search': 1},0.000201,incorrect::city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-naive,0,0.1,False,False,0,1,0.010917021427303553,1,1,['rate_limiting'],{'search': 1},{'search': 1},0.000201,rate limited,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-naive,0,0.1,True,False,0,1,0.009750016033649445,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-naive,0,0.1,False,False,0,1,0.009542010957375169,1,1,['rate_limiting'],{'search': 1},{'search': 1},0.000201,rate limited,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-naive,0,0.1,True,False,0,1,0.009042007150128484,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-naive,0,0.1,True,False,0,1,0.008917006198316813,0,0,[],{'search': 1},{},0.000201,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-naive,0,0.1,False,False,0,1,100.82525000325404,1,1,['timeout'],{'search': 1},{'search': 1},0.000201,tool call timed out,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-naive,0,0.1,True,False,0,1,0.06566598312929273,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-naive,0,0.1,False,False,0,1,0.030499999411404133,1,1,['rate_limiting'],{'search': 1},{'search': 1},0.000201,rate limited,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-naive,0,0.1,False,False,0,1,101.25608299858868,1,1,['timeout'],{'search': 1},{'search': 1},0.000201,tool call timed out,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-naive,0,0.1,True,False,0,1,0.1587499864399433,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,arb-naive,0,0.1,False,False,0,1,0.07929198909550905,1,0,['corrupted_output'],{'calculator': 1},{'calculator': 1},0.0002,{'corrupted': '\x00\x00not-json'},63
+numeric_23,numerical_reasoning,arb-naive,0,0.1,False,False,0,1,0.06650001159869134,1,0,['partial_response'],{'calculator': 1},{'calculator': 1},0.0002,,69
+numeric_24,numerical_reasoning,arb-naive,0,0.1,False,False,0,1,0.05962501745671034,1,0,['partial_response'],{'calculator': 1},{'calculator': 1},0.0002,,77
+numeric_25,numerical_reasoning,arb-naive,0,0.1,True,False,0,1,0.05312499706633389,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,arb-naive,0,0.1,True,False,0,1,0.039834005292505026,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,arb-naive,0,0.1,False,False,0,1,0.043750012991949916,1,0,['incorrect_response'],{'calculator': 1},{'calculator': 1},0.0002,120,113
+numeric_28,numerical_reasoning,arb-naive,0,0.1,False,False,0,1,0.042665982618927956,1,0,['incorrect_response'],{'calculator': 1},{'calculator': 1},0.0002,87,80
+numeric_29,numerical_reasoning,arb-naive,0,0.1,True,False,0,1,0.03833399387076497,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,arb-naive,0,0.1,True,False,0,1,0.039583013858646154,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,arb-naive,0,0.1,False,False,0,3,101.42933300812729,3,1,"['partial_response', 'timeout', 'corrupted_output']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1, 'calculator': 1}",0.000601,{'corrupted': '\x00\x00not-json'},123
+planning_32,planning,arb-naive,0,0.1,False,False,0,3,0.09391701314598322,2,1,"['rate_limiting', 'partial_response']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'calculator': 1}",0.000601,,168
+planning_33,planning,arb-naive,0,0.1,False,False,0,3,101.45549997105263,3,2,"['stale_cached_response', 'timeout', 'unavailable']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1, 'calculator': 1}",0.000601,tool unavailable,215
+planning_34,planning,arb-naive,0,0.1,False,False,0,3,0.12479201541282237,2,1,"['incorrect_response', 'unavailable']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'calculator': 1}",0.000601,tool unavailable,264
+planning_35,planning,arb-naive,0,0.1,True,False,0,3,0.06954200216569006,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,arb-naive,0,0.1,True,False,0,3,0.05529201007448137,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,138,138
+planning_37,planning,arb-naive,0,0.1,True,False,0,3,0.05883298581466079,2,2,"['rate_limiting', 'unavailable']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1}",0.000601,188,188
+planning_38,planning,arb-naive,0,0.1,True,False,0,3,0.05833301111124456,2,1,"['rate_limiting', 'corrupted_output']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1}",0.000601,240,240
+planning_39,planning,arb-naive,0,0.1,False,False,0,3,0.05716699524782598,2,1,"['unavailable', 'incorrect_response']","{'file': 1, 'database': 1, 'calculator': 1}","{'database': 1, 'calculator': 1}",0.000601,301,294
+planning_40,planning,arb-naive,0,0.1,True,False,0,3,101.4091249962803,2,2,"['timeout', 'unavailable']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1}",0.000601,100,100
+orchestration_41,tool_orchestration,arb-naive,0,0.1,False,False,0,3,0.09116702130995691,1,0,['partial_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'calculator': 1},0.000601,,110
+orchestration_42,tool_orchestration,arb-naive,0,0.1,True,False,0,3,0.06233301246538758,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,107,107
+orchestration_43,tool_orchestration,arb-naive,0,0.1,True,False,0,3,0.06329201278276742,1,0,['stale_cached_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'file': 1},0.000601,110,110
+orchestration_44,tool_orchestration,arb-naive,0,0.1,False,False,0,3,101.30462498636916,1,1,['timeout'],"{'file': 1, 'search': 1, 'calculator': 1}",{'calculator': 1},0.000601,tool call timed out,109
+orchestration_45,tool_orchestration,arb-naive,0,0.1,False,False,0,3,0.17033398034982383,3,2,"['rate_limiting', 'rate_limiting', 'corrupted_output']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1, 'calculator': 1}",0.000601,{'corrupted': '\x00\x00not-json'},112
+orchestration_46,tool_orchestration,arb-naive,0,0.1,False,False,0,3,0.1315420086029917,3,0,"['stale_cached_response', 'corrupted_output', 'incorrect_response']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1, 'calculator': 1}",0.000601,122,115
+orchestration_47,tool_orchestration,arb-naive,0,0.1,False,False,0,3,0.07829201058484614,2,0,"['stale_cached_response', 'partial_response']","{'file': 1, 'search': 1, 'calculator': 1}","{'search': 1, 'calculator': 1}",0.000601,,118
+orchestration_48,tool_orchestration,arb-naive,0,0.1,True,False,0,3,0.0675409974064678,2,0,"['incorrect_response', 'corrupted_output']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1}",0.000601,111,111
+orchestration_49,tool_orchestration,arb-naive,0,0.1,True,False,0,3,0.05829200381413102,1,1,['unavailable'],"{'file': 1, 'search': 1, 'calculator': 1}",{'file': 1},0.000601,114,114
+orchestration_50,tool_orchestration,arb-naive,0,0.1,False,False,0,3,0.05895798676647246,1,0,['stale_cached_response'],"{'file': 1, 'search': 1, 'calculator': 1}",{'calculator': 1},0.000601,117 [STALE],117
+multi_hop_01,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,5,5059.465500002261,2,2,"['corrupted_output', 'partial_response']","{'search': 1, 'database': 2, 'calculator': 2}","{'database': 1, 'calculator': 1}",0.001001,15,15
+multi_hop_02,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,3,6,5380.147959018359,3,3,"['partial_response', 'unavailable', 'corrupted_output']","{'search': 3, 'database': 1, 'calculator': 2}","{'search': 2, 'calculator': 1}",0.001201,15,15
+multi_hop_03,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,False,False,5,8,4100.485000002664,7,6,"['partial_response', 'unavailable', 'partial_response', 'unavailable', 'timeout', 'rate_limiting', 'corrupted_output']","{'search': 3, 'database': 2, 'calculator': 3}","{'search': 3, 'database': 1, 'calculator': 3}",0.001601,{'corrupted': '\x00\x00not-json'},15
+multi_hop_04,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,5,7265.015832992503,2,2,"['rate_limiting', 'partial_response']","{'search': 1, 'database': 3, 'calculator': 1}",{'database': 2},0.001001,15,15
+multi_hop_05,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,3,4187.911042012274,0,0,[],"{'search': 1, 'database': 1, 'calculator': 1}",{},0.000601,15,15
+multi_hop_06,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,1,4,5338.526541978354,1,1,['timeout'],"{'search': 1, 'database': 2, 'calculator': 1}",{'database': 1},0.000801,15,15
+multi_hop_07,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,1,4,4298.3867499860935,1,1,['timeout'],"{'search': 2, 'database': 1, 'calculator': 1}",{'search': 1},0.000801,15,15
+multi_hop_08,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,False,False,1,4,4912.680499983253,2,1,"['corrupted_output', 'incorrect_response']","{'search': 1, 'database': 1, 'calculator': 2}",{'calculator': 2},0.000801,22,15
+multi_hop_09,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,5,5839.152041997295,3,2,"['partial_response', 'timeout', 'partial_response']","{'search': 1, 'database': 3, 'calculator': 1}",{'database': 3},0.001001,15,15
+multi_hop_10,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,4,7,4412.936457985779,5,5,"['unavailable', 'unavailable', 'timeout', 'timeout', 'timeout']","{'search': 2, 'database': 3, 'calculator': 2}","{'search': 1, 'database': 3, 'calculator': 1}",0.001401,15,15
+retrieval_11,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.1,True,True,1,2,2263.376540999161,1,1,['incorrect_response'],{'search': 2},{'search': 1},0.000401,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,3,3149.803999986034,2,2,"['rate_limiting', 'incorrect_response']",{'search': 3},{'search': 2},0.000601,city_12 population is 116044.,city_12 population is 116044.
+retrieval_13,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,1,1536.0481250099838,0,0,[],{'search': 1},{},0.000201,city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.1,True,True,1,2,1026.297665986931,1,1,['rate_limiting'],{'search': 2},{'search': 1},0.000401,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,1,1430.7777500071097,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,1,1232.6840410241857,0,0,[],{'search': 1},{},0.000201,city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.1,True,True,1,2,1843.4846669842955,1,1,['timeout'],{'search': 2},{'search': 1},0.000401,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,1,1226.3120419811457,0,0,[],{'search': 1},{},0.000201,city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.1,False,False,2,3,1500.139208015753,3,3,"['rate_limiting', 'incorrect_response', 'corrupted_output']",{'search': 3},{'search': 3},0.000601,{'corrupted': '\x00\x00not-json'},city_19 population is 125403.
+retrieval_20,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.1,True,True,1,2,1567.95908298227,1,1,['timeout'],{'search': 2},{'search': 1},0.000401,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,1,875.9637499751989,0,0,[],{'calculator': 1},{},0.0002,59,59
+numeric_22,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,False,False,2,3,101.47245897678658,3,3,"['corrupted_output', 'timeout', 'rate_limiting']",{'calculator': 3},{'calculator': 3},0.0006,rate limited,63
+numeric_23,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,1,2,1936.4555000211112,1,1,['partial_response'],{'calculator': 2},{'calculator': 1},0.0004,69,69
+numeric_24,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,1,2,2311.286999989534,1,1,['partial_response'],{'calculator': 2},{'calculator': 1},0.0004,77,77
+numeric_25,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,1,1536.6196249960922,0,0,[],{'calculator': 1},{},0.0002,87,87
+numeric_26,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,1,1034.2447919829283,0,0,[],{'calculator': 1},{},0.0002,99,99
+numeric_27,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,False,False,0,1,1419.439124991186,1,0,['incorrect_response'],{'calculator': 1},{'calculator': 1},0.0002,120,113
+numeric_28,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,False,False,0,1,3341.7827499797568,1,0,['incorrect_response'],{'calculator': 1},{'calculator': 1},0.0002,87,80
+numeric_29,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,1,1057.5086250028107,0,0,[],{'calculator': 1},{},0.0002,84,84
+numeric_30,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,1,1006.4419579866808,0,0,[],{'calculator': 1},{},0.0002,90,90
+planning_31,planning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,5,4293.997375003528,3,3,"['partial_response', 'timeout', 'corrupted_output']","{'file': 3, 'database': 1, 'calculator': 1}",{'file': 3},0.001001,123,123
+planning_32,planning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,5,6575.686124997446,2,2,"['rate_limiting', 'partial_response']","{'file': 2, 'database': 2, 'calculator': 1}","{'file': 1, 'database': 1}",0.001001,168,168
+planning_33,planning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,5,4125.858042010805,3,3,"['stale_cached_response', 'timeout', 'unavailable']","{'file': 3, 'database': 1, 'calculator': 1}",{'file': 3},0.001001,215,215
+planning_34,planning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,5,3867.45299998438,3,2,"['incorrect_response', 'unavailable', 'corrupted_output']","{'file': 1, 'database': 1, 'calculator': 3}","{'file': 1, 'calculator': 2}",0.001001,264,264
+planning_35,planning,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,3,3511.2821249931585,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,90,90
+planning_36,planning,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,3,4075.761166983284,0,0,[],"{'file': 1, 'database': 1, 'calculator': 1}",{},0.000601,138,138
+planning_37,planning,llm-claude-haiku-4-5-20251001,0,0.1,False,False,2,5,4012.7812919963617,3,2,"['rate_limiting', 'unavailable', 'incorrect_response']","{'file': 3, 'database': 1, 'calculator': 1}","{'file': 2, 'calculator': 1}",0.001001,195,188
+planning_38,planning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,4,7,3755.3378329903353,4,4,"['rate_limiting', 'corrupted_output', 'corrupted_output', 'corrupted_output']","{'file': 3, 'database': 3, 'calculator': 1}","{'file': 2, 'database': 2}",0.001401,240,240
+planning_39,planning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,5,7682.967707980424,2,2,"['unavailable', 'incorrect_response']","{'file': 1, 'database': 3, 'calculator': 1}",{'database': 2},0.001001,294,294
+planning_40,planning,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,5,3684.1669999994338,2,2,"['timeout', 'unavailable']","{'file': 3, 'database': 1, 'calculator': 1}",{'file': 2},0.001001,100,100
+orchestration_41,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.1,False,False,2,5,8290.063042019028,3,3,"['partial_response', 'stale_cached_response', 'rate_limiting']","{'file': 1, 'search': 1, 'calculator': 3}",{'calculator': 3},0.001001,rate limited,110
+orchestration_42,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.1,True,False,0,3,4125.196458015125,0,0,[],"{'file': 1, 'search': 1, 'calculator': 1}",{},0.000601,107,107
+orchestration_43,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,5,5272.320290998323,2,2,"['stale_cached_response', 'corrupted_output']","{'file': 2, 'search': 1, 'calculator': 2}","{'file': 1, 'calculator': 1}",0.001001,110,110
+orchestration_44,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.1,False,False,2,5,4557.840124994982,3,2,"['timeout', 'timeout', 'incorrect_response']","{'file': 1, 'search': 1, 'calculator': 3}",{'calculator': 3},0.001001,116,109
+orchestration_45,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.1,True,True,5,8,3820.7893749931827,6,6,"['rate_limiting', 'rate_limiting', 'corrupted_output', 'stale_cached_response', 'timeout', 'rate_limiting']","{'file': 3, 'search': 3, 'calculator': 2}","{'file': 3, 'search': 2, 'calculator': 1}",0.001601,112,112
+orchestration_46,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.1,True,True,3,6,6877.0218330028,4,3,"['stale_cached_response', 'corrupted_output', 'incorrect_response', 'stale_cached_response']","{'file': 3, 'search': 2, 'calculator': 1}","{'file': 3, 'search': 1}",0.001201,115,115
+orchestration_47,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.1,True,True,3,6,8830.152750015259,3,3,"['stale_cached_response', 'partial_response', 'partial_response']","{'file': 1, 'search': 3, 'calculator': 2}","{'search': 2, 'calculator': 1}",0.001201,118,118
+orchestration_48,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,5,4668.096458015498,2,2,"['incorrect_response', 'corrupted_output']","{'file': 3, 'search': 1, 'calculator': 1}",{'file': 2},0.001001,111,111
+orchestration_49,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.1,True,True,3,6,4849.284541007364,3,3,"['unavailable', 'unavailable', 'partial_response']","{'file': 2, 'search': 1, 'calculator': 3}","{'file': 1, 'calculator': 2}",0.001201,114,114
+orchestration_50,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.1,True,True,2,5,5574.497207999229,2,2,"['stale_cached_response', 'partial_response']","{'file': 1, 'search': 1, 'calculator': 3}",{'calculator': 2},0.001001,117,117
+multi_hop_01,multi_hop_reasoning,arb-resilient,0,0.2,False,False,4,7,202.45079201413319,6,5,"['timeout', 'incorrect_response', 'incorrect_response', 'timeout', 'rate_limiting', 'rate_limiting']","{'search': 2, 'database': 1, 'calculator': 4}","{'search': 2, 'calculator': 4}",0.001401,rate limited,15
+multi_hop_02,multi_hop_reasoning,arb-resilient,0,0.2,True,True,5,8,304.6869579993654,5,5,"['timeout', 'rate_limiting', 'stale_cached_response', 'timeout', 'timeout']","{'search': 1, 'database': 3, 'calculator': 4}","{'database': 2, 'calculator': 3}",0.001601,15,15
+multi_hop_03,multi_hop_reasoning,arb-resilient,0,0.2,False,False,6,9,202.86979200318456,9,8,"['stale_cached_response', 'unavailable', 'stale_cached_response', 'stale_cached_response', 'corrupted_output', 'timeout', 'unavailable', 'timeout', 'incorrect_response']","{'search': 1, 'database': 4, 'calculator': 4}","{'search': 1, 'database': 4, 'calculator': 4}",0.001801,22,15
+multi_hop_04,multi_hop_reasoning,arb-resilient,0,0.2,True,True,5,8,0.4109590081498027,5,5,"['unavailable', 'rate_limiting', 'unavailable', 'incorrect_response', 'corrupted_output']","{'search': 3, 'database': 2, 'calculator': 3}","{'search': 2, 'database': 1, 'calculator': 2}",0.001601,15,15
+multi_hop_05,multi_hop_reasoning,arb-resilient,0,0.2,False,False,6,9,102.15758299455047,8,7,"['unavailable', 'stale_cached_response', 'timeout', 'rate_limiting', 'incorrect_response', 'stale_cached_response', 'incorrect_response', 'partial_response']","{'search': 2, 'database': 3, 'calculator': 4}","{'search': 2, 'database': 2, 'calculator': 4}",0.001801,,15
+multi_hop_06,multi_hop_reasoning,arb-resilient,0,0.2,True,True,5,8,102.04641698510386,6,6,"['partial_response', 'timeout', 'unavailable', 'unavailable', 'stale_cached_response', 'partial_response']","{'search': 2, 'database': 4, 'calculator': 2}","{'search': 1, 'database': 4, 'calculator': 1}",0.001601,15,15
+multi_hop_07,multi_hop_reasoning,arb-resilient,0,0.2,False,False,9,12,101.98091698111966,11,11,"['timeout', 'unavailable', 'partial_response', 'incorrect_response', 'stale_cached_response', 'partial_response', 'incorrect_response', 'partial_response', 'incorrect_response', 'unavailable', 'unavailable']","{'search': 4, 'database': 4, 'calculator': 4}","{'search': 3, 'database': 4, 'calculator': 4}",0.002401,tool unavailable,15
+multi_hop_08,multi_hop_reasoning,arb-resilient,0,0.2,False,False,5,8,101.69474998838268,6,6,"['rate_limiting', 'corrupted_output', 'partial_response', 'partial_response', 'unavailable', 'timeout']","{'search': 1, 'database': 3, 'calculator': 4}","{'database': 2, 'calculator': 4}",0.001601,tool call timed out,15
+multi_hop_09,multi_hop_reasoning,arb-resilient,0,0.2,True,False,0,3,0.2783329982776195,1,0,['incorrect_response'],"{'search': 1, 'database': 1, 'calculator': 1}",{'search': 1},0.000601,15,15
+multi_hop_10,multi_hop_reasoning,arb-resilient,0,0.2,True,True,3,6,0.295750010991469,4,3,"['corrupted_output', 'partial_response', 'stale_cached_response', 'incorrect_response']","{'search': 3, 'database': 1, 'calculator': 2}","{'search': 3, 'calculator': 1}",0.001201,15,15
+retrieval_11,information_retrieval,arb-resilient,0,0.2,True,True,2,3,0.11445899144746363,2,2,"['partial_response', 'stale_cached_response']",{'search': 3},{'search': 2},0.000601,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-resilient,0,0.2,False,False,3,4,0.13600001693703234,4,4,"['partial_response', 'rate_limiting', 'unavailable', 'unavailable']",{'search': 4},{'search': 4},0.000801,tool unavailable,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-resilient,0,0.2,False,False,3,4,101.52191697852686,4,4,"['incorrect_response', 'timeout', 'rate_limiting', 'partial_response']",{'search': 4},{'search': 4},0.000801,city_13 popula,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-resilient,0,0.2,True,False,0,1,0.05716702435165644,0,0,[],{'search': 1},{},0.000201,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-resilient,0,0.2,True,False,0,1,0.055625016102567315,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-resilient,0,0.2,False,False,3,4,0.0755840155761689,4,4,"['incorrect_response', 'corrupted_output', 'incorrect_response', 'unavailable']",{'search': 4},{'search': 4},0.000801,tool unavailable,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-resilient,0,0.2,True,False,0,1,0.023083004634827375,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-resilient,0,0.2,False,False,3,4,101.38566698879004,4,4,"['unavailable', 'timeout', 'incorrect_response', 'partial_response']",{'search': 4},{'search': 4},0.000801,city_18 popula,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-resilient,0,0.2,True,True,3,4,0.16200001118704677,3,3,"['incorrect_response', 'stale_cached_response', 'stale_cached_response']",{'search': 4},{'search': 3},0.000801,city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-resilient,0,0.2,True,True,1,2,0.08037500083446503,1,1,['corrupted_output'],{'search': 2},{'search': 1},0.000401,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-resilient,0,0.2,False,False,3,4,0.49770798068493605,4,4,"['unavailable', 'incorrect_response', 'corrupted_output', 'unavailable']",{'calculator': 4},{'calculator': 4},0.0008,tool unavailable,59
+numeric_22,numerical_reasoning,arb-resilient,0,0.2,True,True,3,4,0.34404100733809173,3,3,"['partial_response', 'unavailable', 'unavailable']",{'calculator': 4},{'calculator': 3},0.0008,63,63
+numeric_23,numerical_reasoning,arb-resilient,0,0.2,False,False,3,4,0.3404580056667328,4,4,"['corrupted_output', 'stale_cached_response', 'unavailable', 'unavailable']",{'calculator': 4},{'calculator': 4},0.0008,tool unavailable,69
+numeric_24,numerical_reasoning,arb-resilient,0,0.2,True,True,2,3,102.03029098920524,2,2,"['timeout', 'incorrect_response']",{'calculator': 3},{'calculator': 2},0.0006,77,77
+numeric_25,numerical_reasoning,arb-resilient,0,0.2,False,False,3,4,0.38458401104435325,4,4,"['incorrect_response', 'partial_response', 'stale_cached_response', 'unavailable']",{'calculator': 4},{'calculator': 4},0.0008,tool unavailable,87
+numeric_26,numerical_reasoning,arb-resilient,0,0.2,False,False,3,4,0.35254101385362446,4,4,"['unavailable', 'stale_cached_response', 'incorrect_response', 'stale_cached_response']",{'calculator': 4},{'calculator': 4},0.0008,99 [STALE],99
+numeric_27,numerical_reasoning,arb-resilient,0,0.2,True,False,0,1,0.09804201545193791,0,0,[],{'calculator': 1},{},0.0002,113,113
+numeric_28,numerical_reasoning,arb-resilient,0,0.2,False,False,3,4,101.69908401439898,4,4,"['incorrect_response', 'partial_response', 'corrupted_output', 'timeout']",{'calculator': 4},{'calculator': 4},0.0008,tool call timed out,80
+numeric_29,numerical_reasoning,arb-resilient,0,0.2,True,True,1,2,0.3007909981533885,1,1,['stale_cached_response'],{'calculator': 2},{'calculator': 1},0.0004,84,84
+numeric_30,numerical_reasoning,arb-resilient,0,0.2,True,True,2,3,0.160708004841581,2,2,"['incorrect_response', 'unavailable']",{'calculator': 3},{'calculator': 2},0.0006,90,90
+planning_31,planning,arb-resilient,0,0.2,True,True,5,8,202.84804099355824,6,6,"['incorrect_response', 'partial_response', 'partial_response', 'timeout', 'timeout', 'corrupted_output']","{'file': 3, 'database': 4, 'calculator': 1}","{'file': 2, 'database': 4}",0.001601,123,123
+planning_32,planning,arb-resilient,0,0.2,False,False,3,6,0.35187500179745257,4,4,"['stale_cached_response', 'rate_limiting', 'corrupted_output', 'rate_limiting']","{'file': 1, 'database': 1, 'calculator': 4}",{'calculator': 4},0.001201,rate limited,168
+planning_33,planning,arb-resilient,0,0.2,True,True,4,7,101.66483302600682,5,5,"['unavailable', 'stale_cached_response', 'stale_cached_response', 'timeout', 'stale_cached_response']","{'file': 1, 'database': 4, 'calculator': 2}","{'database': 4, 'calculator': 1}",0.001401,215,215
+planning_34,planning,arb-resilient,0,0.2,True,True,8,11,101.70770800323226,9,9,"['unavailable', 'corrupted_output', 'corrupted_output', 'corrupted_output', 'partial_response', 'corrupted_output', 'unavailable', 'timeout', 'unavailable']","{'file': 4, 'database': 4, 'calculator': 3}","{'file': 3, 'database': 4, 'calculator': 2}",0.002201,264,264
+planning_35,planning,arb-resilient,0,0.2,True,True,6,9,101.80283398949541,7,7,"['unavailable', 'stale_cached_response', 'stale_cached_response', 'rate_limiting', 'rate_limiting', 'timeout', 'corrupted_output']","{'file': 4, 'database': 1, 'calculator': 4}","{'file': 4, 'calculator': 3}",0.001801,90,90
+planning_36,planning,arb-resilient,0,0.2,True,True,6,9,0.4237920220475644,6,6,"['partial_response', 'stale_cached_response', 'corrupted_output', 'incorrect_response', 'rate_limiting', 'rate_limiting']","{'file': 4, 'database': 4, 'calculator': 1}","{'file': 3, 'database': 3}",0.001801,138,138
+planning_37,planning,arb-resilient,0,0.2,True,True,3,6,0.2508750185370445,4,4,"['incorrect_response', 'rate_limiting', 'unavailable', 'corrupted_output']","{'file': 4, 'database': 1, 'calculator': 1}",{'file': 4},0.001201,188,188
+planning_38,planning,arb-resilient,0,0.2,True,True,5,8,0.36258299951441586,5,5,"['rate_limiting', 'rate_limiting', 'incorrect_response', 'partial_response', 'unavailable']","{'file': 4, 'database': 3, 'calculator': 1}","{'file': 3, 'database': 2}",0.001601,240,240
+planning_39,planning,arb-resilient,0,0.2,False,False,9,12,203.65412498358637,12,12,"['timeout', 'partial_response', 'unavailable', 'unavailable', 'stale_cached_response', 'stale_cached_response', 'timeout', 'corrupted_output', 'stale_cached_response', 'corrupted_output', 'partial_response', 'rate_limiting']","{'file': 4, 'database': 4, 'calculator': 4}","{'file': 4, 'database': 4, 'calculator': 4}",0.002401,rate limited,294
+planning_40,planning,arb-resilient,0,0.2,False,False,6,9,0.46999999904073775,7,7,"['partial_response', 'stale_cached_response', 'stale_cached_response', 'stale_cached_response', 'incorrect_response', 'rate_limiting', 'unavailable']","{'file': 3, 'database': 2, 'calculator': 4}","{'file': 2, 'database': 1, 'calculator': 4}",0.001801,tool unavailable,100
+orchestration_41,tool_orchestration,arb-resilient,0,0.2,True,True,1,4,0.19987497944384813,2,1,"['rate_limiting', 'stale_cached_response']","{'file': 2, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1}",0.000801,110,110
+orchestration_42,tool_orchestration,arb-resilient,0,0.2,False,False,6,9,0.4282920272089541,8,8,"['incorrect_response', 'rate_limiting', 'corrupted_output', 'partial_response', 'unavailable', 'unavailable', 'unavailable', 'stale_cached_response']","{'file': 4, 'search': 1, 'calculator': 4}","{'file': 4, 'calculator': 4}",0.001801,107 [STALE],107
+orchestration_43,tool_orchestration,arb-resilient,0,0.2,False,False,9,12,203.46408401383087,12,12,"['unavailable', 'incorrect_response', 'unavailable', 'unavailable', 'unavailable', 'timeout', 'timeout', 'unavailable', 'incorrect_response', 'incorrect_response', 'unavailable', 'corrupted_output']","{'file': 4, 'search': 4, 'calculator': 4}","{'file': 4, 'search': 4, 'calculator': 4}",0.002401,{'corrupted': '\x00\x00not-json'},110
+orchestration_44,tool_orchestration,arb-resilient,0,0.2,True,True,1,4,102.04766702372581,2,1,"['timeout', 'stale_cached_response']","{'file': 2, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1}",0.000801,109,109
+orchestration_45,tool_orchestration,arb-resilient,0,0.2,True,True,5,8,0.4856659797951579,5,5,"['stale_cached_response', 'unavailable', 'partial_response', 'unavailable', 'partial_response']","{'file': 3, 'search': 1, 'calculator': 4}","{'file': 2, 'calculator': 3}",0.001601,112,112
+orchestration_46,tool_orchestration,arb-resilient,0,0.2,False,False,8,11,304.9720840062946,10,10,"['partial_response', 'incorrect_response', 'unavailable', 'timeout', 'timeout', 'partial_response', 'unavailable', 'corrupted_output', 'timeout', 'stale_cached_response']","{'file': 4, 'search': 3, 'calculator': 4}","{'file': 4, 'search': 2, 'calculator': 4}",0.002201,115 [STALE],115
+orchestration_47,tool_orchestration,arb-resilient,0,0.2,True,True,4,7,0.3624160017352551,4,4,"['unavailable', 'unavailable', 'corrupted_output', 'stale_cached_response']","{'file': 3, 'search': 2, 'calculator': 2}","{'file': 2, 'search': 1, 'calculator': 1}",0.001401,118,118
+orchestration_48,tool_orchestration,arb-resilient,0,0.2,False,False,5,8,203.31712500774302,7,6,"['timeout', 'timeout', 'stale_cached_response', 'partial_response', 'rate_limiting', 'unavailable', 'corrupted_output']","{'file': 3, 'search': 1, 'calculator': 4}","{'file': 2, 'search': 1, 'calculator': 4}",0.001601,{'corrupted': '\x00\x00not-json'},111
+orchestration_49,tool_orchestration,arb-resilient,0,0.2,False,False,6,9,101.72820900334045,9,8,"['corrupted_output', 'rate_limiting', 'corrupted_output', 'unavailable', 'incorrect_response', 'stale_cached_response', 'rate_limiting', 'timeout', 'unavailable']","{'file': 4, 'search': 1, 'calculator': 4}","{'file': 4, 'search': 1, 'calculator': 4}",0.001801,tool unavailable,114
+orchestration_50,tool_orchestration,arb-resilient,0,0.2,True,True,3,6,1.00545899476856,3,3,"['rate_limiting', 'partial_response', 'rate_limiting']","{'file': 1, 'search': 2, 'calculator': 3}","{'search': 1, 'calculator': 2}",0.001201,117,117
+multi_hop_01,multi_hop_reasoning,arb-single-retry,0,0.2,False,False,2,5,203.44212499912828,4,3,"['timeout', 'incorrect_response', 'incorrect_response', 'timeout']","{'search': 2, 'database': 1, 'calculator': 2}","{'search': 2, 'calculator': 2}",0.001001,tool call timed out,15
+multi_hop_02,multi_hop_reasoning,arb-single-retry,0,0.2,True,True,1,4,101.6631250095088,2,2,"['timeout', 'rate_limiting']","{'search': 1, 'database': 2, 'calculator': 1}",{'database': 2},0.000801,15,15
+multi_hop_03,multi_hop_reasoning,arb-single-retry,0,0.2,False,False,2,5,0.20833397866226733,5,4,"['stale_cached_response', 'unavailable', 'stale_cached_response', 'stale_cached_response', 'corrupted_output']","{'search': 1, 'database': 2, 'calculator': 2}","{'search': 1, 'database': 2, 'calculator': 2}",0.001001,{'corrupted': '\x00\x00not-json'},15
+multi_hop_04,multi_hop_reasoning,arb-single-retry,0,0.2,True,True,2,5,0.1391660189256072,3,3,"['unavailable', 'rate_limiting', 'unavailable']","{'search': 2, 'database': 1, 'calculator': 2}","{'search': 2, 'calculator': 1}",0.001001,15,15
+multi_hop_05,multi_hop_reasoning,arb-single-retry,0,0.2,True,True,2,5,101.75000000162981,4,3,"['unavailable', 'stale_cached_response', 'timeout', 'rate_limiting']","{'search': 2, 'database': 2, 'calculator': 1}","{'search': 2, 'database': 2}",0.001001,15,15
+multi_hop_06,multi_hop_reasoning,arb-single-retry,0,0.2,False,False,3,6,102.01008300646208,5,5,"['partial_response', 'timeout', 'unavailable', 'unavailable', 'stale_cached_response']","{'search': 2, 'database': 2, 'calculator': 2}","{'search': 1, 'database': 2, 'calculator': 2}",0.001201,15 [STALE],15
+multi_hop_07,multi_hop_reasoning,arb-single-retry,0,0.2,False,False,3,6,101.68758302461356,5,5,"['timeout', 'unavailable', 'partial_response', 'incorrect_response', 'stale_cached_response']","{'search': 2, 'database': 2, 'calculator': 2}","{'search': 2, 'database': 1, 'calculator': 2}",0.001201,15 [STALE],15
+multi_hop_08,multi_hop_reasoning,arb-single-retry,0,0.2,True,True,1,4,0.19283301662653685,2,2,"['rate_limiting', 'corrupted_output']","{'search': 1, 'database': 2, 'calculator': 1}",{'database': 2},0.000801,15,15
+multi_hop_09,multi_hop_reasoning,arb-single-retry,0,0.2,True,False,0,3,0.14487499720416963,1,0,['incorrect_response'],"{'search': 1, 'database': 1, 'calculator': 1}",{'search': 1},0.000601,15,15
+multi_hop_10,multi_hop_reasoning,arb-single-retry,0,0.2,True,True,3,6,0.3193749871570617,4,4,"['corrupted_output', 'partial_response', 'stale_cached_response', 'incorrect_response']","{'search': 2, 'database': 2, 'calculator': 2}","{'search': 2, 'database': 1, 'calculator': 1}",0.001201,15,15
+retrieval_11,information_retrieval,arb-single-retry,0,0.2,False,False,1,2,0.09012498776428401,2,2,"['partial_response', 'stale_cached_response']",{'search': 2},{'search': 2},0.000401,city_11 population is 114707. [STALE],city_11 population is 114707.
+retrieval_12,information_retrieval,arb-single-retry,0,0.2,False,False,1,2,0.09704200783744454,2,2,"['partial_response', 'rate_limiting']",{'search': 2},{'search': 2},0.000401,rate limited,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-single-retry,0,0.2,False,False,1,2,101.38270797324367,2,2,"['incorrect_response', 'timeout']",{'search': 2},{'search': 2},0.000401,tool call timed out,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-single-retry,0,0.2,True,False,0,1,0.10391700197942555,0,0,[],{'search': 1},{},0.000201,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-single-retry,0,0.2,True,False,0,1,0.06374999065883458,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-single-retry,0,0.2,False,False,1,2,0.1126249844674021,2,2,"['incorrect_response', 'corrupted_output']",{'search': 2},{'search': 2},0.000401,{'corrupted': '\x00\x00not-json'},city_16 population is 121392.
+retrieval_17,information_retrieval,arb-single-retry,0,0.2,True,False,0,1,0.04629199975170195,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-single-retry,0,0.2,False,False,1,2,101.13420899142511,2,2,"['unavailable', 'timeout']",{'search': 2},{'search': 2},0.000401,tool call timed out,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-single-retry,0,0.2,False,False,1,2,0.07116701453924179,2,2,"['incorrect_response', 'stale_cached_response']",{'search': 2},{'search': 2},0.000401,city_19 population is 125403. [STALE],city_19 population is 125403.
+retrieval_20,information_retrieval,arb-single-retry,0,0.2,True,True,1,2,0.027417001547291875,1,1,['corrupted_output'],{'search': 2},{'search': 1},0.000401,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-single-retry,0,0.2,False,False,1,2,0.12983399210497737,2,2,"['unavailable', 'incorrect_response']",{'calculator': 2},{'calculator': 2},0.0004,66,59
+numeric_22,numerical_reasoning,arb-single-retry,0,0.2,False,False,1,2,0.05745800444856286,2,2,"['partial_response', 'unavailable']",{'calculator': 2},{'calculator': 2},0.0004,tool unavailable,63
+numeric_23,numerical_reasoning,arb-single-retry,0,0.2,False,False,1,2,0.056249991757795215,2,2,"['corrupted_output', 'stale_cached_response']",{'calculator': 2},{'calculator': 2},0.0004,69 [STALE],69
+numeric_24,numerical_reasoning,arb-single-retry,0,0.2,False,False,1,2,101.58491600304842,2,2,"['timeout', 'incorrect_response']",{'calculator': 2},{'calculator': 2},0.0004,84,77
+numeric_25,numerical_reasoning,arb-single-retry,0,0.2,False,False,1,2,0.22687498130835593,2,2,"['incorrect_response', 'partial_response']",{'calculator': 2},{'calculator': 2},0.0004,,87
+numeric_26,numerical_reasoning,arb-single-retry,0,0.2,False,False,1,2,0.19945797976106405,2,2,"['unavailable', 'stale_cached_response']",{'calculator': 2},{'calculator': 2},0.0004,99 [STALE],99
+numeric_27,numerical_reasoning,arb-single-retry,0,0.2,True,False,0,1,0.10579099762253463,0,0,[],{'calculator': 1},{},0.0002,113,113
+numeric_28,numerical_reasoning,arb-single-retry,0,0.2,False,False,1,2,0.22995899780653417,2,2,"['incorrect_response', 'partial_response']",{'calculator': 2},{'calculator': 2},0.0004,,80
+numeric_29,numerical_reasoning,arb-single-retry,0,0.2,True,True,1,2,0.12399998377077281,1,1,['stale_cached_response'],{'calculator': 2},{'calculator': 1},0.0004,84,84
+numeric_30,numerical_reasoning,arb-single-retry,0,0.2,False,False,1,2,0.07237499812617898,2,2,"['incorrect_response', 'unavailable']",{'calculator': 2},{'calculator': 2},0.0004,tool unavailable,90
+planning_31,planning,arb-single-retry,0,0.2,False,False,2,5,101.34587500942871,4,4,"['incorrect_response', 'partial_response', 'partial_response', 'timeout']","{'file': 2, 'database': 1, 'calculator': 2}","{'file': 2, 'calculator': 2}",0.001001,tool call timed out,123
+planning_32,planning,arb-single-retry,0,0.2,False,False,1,4,0.3261669771745801,2,2,"['stale_cached_response', 'rate_limiting']","{'file': 1, 'database': 1, 'calculator': 2}",{'calculator': 2},0.000801,rate limited,168
+planning_33,planning,arb-single-retry,0,0.2,False,False,2,5,101.98241702164523,4,4,"['unavailable', 'stale_cached_response', 'stale_cached_response', 'timeout']","{'file': 1, 'database': 2, 'calculator': 2}","{'database': 2, 'calculator': 2}",0.001001,tool call timed out,215
+planning_34,planning,arb-single-retry,0,0.2,False,False,3,6,0.2532920043449849,5,5,"['unavailable', 'corrupted_output', 'corrupted_output', 'corrupted_output', 'partial_response']","{'file': 2, 'database': 2, 'calculator': 2}","{'file': 2, 'database': 1, 'calculator': 2}",0.001201,,264
+planning_35,planning,arb-single-retry,0,0.2,True,True,2,5,0.1119170046877116,4,4,"['unavailable', 'stale_cached_response', 'stale_cached_response', 'rate_limiting']","{'file': 2, 'database': 2, 'calculator': 1}","{'file': 2, 'database': 2}",0.001001,90,90
+planning_36,planning,arb-single-retry,0,0.2,False,False,3,6,0.11612498201429844,5,5,"['partial_response', 'stale_cached_response', 'corrupted_output', 'incorrect_response', 'rate_limiting']","{'file': 2, 'database': 2, 'calculator': 2}","{'file': 2, 'database': 1, 'calculator': 2}",0.001201,rate limited,138
+planning_37,planning,arb-single-retry,0,0.2,True,True,2,5,0.08525000885128975,4,4,"['incorrect_response', 'rate_limiting', 'unavailable', 'corrupted_output']","{'file': 2, 'database': 2, 'calculator': 1}","{'file': 2, 'database': 2}",0.001001,188,188
+planning_38,planning,arb-single-retry,0,0.2,False,False,3,6,0.11079100659117103,5,5,"['rate_limiting', 'rate_limiting', 'incorrect_response', 'partial_response', 'unavailable']","{'file': 2, 'database': 2, 'calculator': 2}","{'file': 2, 'database': 1, 'calculator': 2}",0.001201,tool unavailable,240
+planning_39,planning,arb-single-retry,0,0.2,False,False,3,6,101.77045801538043,6,6,"['timeout', 'partial_response', 'unavailable', 'unavailable', 'stale_cached_response', 'stale_cached_response']","{'file': 2, 'database': 2, 'calculator': 2}","{'file': 2, 'database': 2, 'calculator': 2}",0.001201,294 [STALE],294
+planning_40,planning,arb-single-retry,0,0.2,True,True,2,5,0.2603749744594097,3,3,"['partial_response', 'stale_cached_response', 'stale_cached_response']","{'file': 2, 'database': 1, 'calculator': 2}","{'file': 2, 'calculator': 1}",0.001001,100,100
+orchestration_41,tool_orchestration,arb-single-retry,0,0.2,True,True,1,4,0.15375000657513738,2,1,"['rate_limiting', 'stale_cached_response']","{'file': 2, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1}",0.000801,110,110
+orchestration_42,tool_orchestration,arb-single-retry,0,0.2,True,True,2,5,0.17012501484714448,4,4,"['incorrect_response', 'rate_limiting', 'corrupted_output', 'partial_response']","{'file': 2, 'search': 2, 'calculator': 1}","{'file': 2, 'search': 2}",0.001001,107,107
+orchestration_43,tool_orchestration,arb-single-retry,0,0.2,False,False,3,6,101.4080409950111,6,6,"['unavailable', 'incorrect_response', 'unavailable', 'unavailable', 'unavailable', 'timeout']","{'file': 2, 'search': 2, 'calculator': 2}","{'file': 2, 'search': 2, 'calculator': 2}",0.001201,tool call timed out,110
+orchestration_44,tool_orchestration,arb-single-retry,0,0.2,True,True,1,4,101.5987909922842,2,1,"['timeout', 'stale_cached_response']","{'file': 2, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1}",0.000801,109,109
+orchestration_45,tool_orchestration,arb-single-retry,0,0.2,True,True,1,4,0.1984169939532876,2,2,"['stale_cached_response', 'unavailable']","{'file': 2, 'search': 1, 'calculator': 1}",{'file': 2},0.000801,112,112
+orchestration_46,tool_orchestration,arb-single-retry,0,0.2,False,False,3,6,203.41679200646468,6,6,"['partial_response', 'incorrect_response', 'unavailable', 'timeout', 'timeout', 'partial_response']","{'file': 2, 'search': 2, 'calculator': 2}","{'file': 2, 'search': 2, 'calculator': 2}",0.001201,,115
+orchestration_47,tool_orchestration,arb-single-retry,0,0.2,True,True,2,5,0.09258300997316837,3,3,"['unavailable', 'unavailable', 'corrupted_output']","{'file': 2, 'search': 1, 'calculator': 2}","{'file': 2, 'calculator': 1}",0.001001,118,118
+orchestration_48,tool_orchestration,arb-single-retry,0,0.2,False,False,2,5,202.9797910072375,4,4,"['timeout', 'timeout', 'stale_cached_response', 'partial_response']","{'file': 2, 'search': 1, 'calculator': 2}","{'file': 2, 'calculator': 2}",0.001001,,111
+orchestration_49,tool_orchestration,arb-single-retry,0,0.2,False,False,3,6,0.31383300665766,6,6,"['corrupted_output', 'rate_limiting', 'corrupted_output', 'unavailable', 'incorrect_response', 'stale_cached_response']","{'file': 2, 'search': 2, 'calculator': 2}","{'file': 2, 'search': 2, 'calculator': 2}",0.001201,114 [STALE],114
+orchestration_50,tool_orchestration,arb-single-retry,0,0.2,False,False,2,5,0.15233299927785993,3,3,"['rate_limiting', 'partial_response', 'rate_limiting']","{'file': 1, 'search': 2, 'calculator': 2}","{'search': 1, 'calculator': 2}",0.001001,rate limited,117
+multi_hop_01,multi_hop_reasoning,arb-naive,0,0.2,True,False,0,3,101.64583299774677,2,1,"['timeout', 'incorrect_response']","{'search': 1, 'database': 1, 'calculator': 1}","{'search': 1, 'database': 1}",0.000601,15,15
+multi_hop_02,multi_hop_reasoning,arb-naive,0,0.2,False,False,0,3,102.46395799913444,2,2,"['timeout', 'rate_limiting']","{'search': 1, 'database': 1, 'calculator': 1}","{'database': 1, 'calculator': 1}",0.000601,rate limited,15
+multi_hop_03,multi_hop_reasoning,arb-naive,0,0.2,False,False,0,3,0.23845801479183137,3,1,"['stale_cached_response', 'unavailable', 'stale_cached_response']","{'search': 1, 'database': 1, 'calculator': 1}","{'search': 1, 'database': 1, 'calculator': 1}",0.000601,15 [STALE],15
+multi_hop_04,multi_hop_reasoning,arb-naive,0,0.2,True,False,0,3,0.15666699619032443,2,2,"['unavailable', 'rate_limiting']","{'search': 1, 'database': 1, 'calculator': 1}","{'search': 1, 'database': 1}",0.000601,15,15
+multi_hop_05,multi_hop_reasoning,arb-naive,0,0.2,False,False,0,3,101.45874999579974,3,2,"['unavailable', 'stale_cached_response', 'timeout']","{'search': 1, 'database': 1, 'calculator': 1}","{'search': 1, 'database': 1, 'calculator': 1}",0.000601,tool call timed out,15
+multi_hop_06,multi_hop_reasoning,arb-naive,0,0.2,False,False,0,3,109.59195799659938,2,1,"['partial_response', 'timeout']","{'search': 1, 'database': 1, 'calculator': 1}","{'search': 1, 'calculator': 1}",0.000601,tool call timed out,15
+multi_hop_07,multi_hop_reasoning,arb-naive,0,0.2,False,False,0,3,100.6352909898851,3,2,"['timeout', 'unavailable', 'partial_response']","{'search': 1, 'database': 1, 'calculator': 1}","{'search': 1, 'database': 1, 'calculator': 1}",0.000601,,15
+multi_hop_08,multi_hop_reasoning,arb-naive,0,0.2,False,False,0,3,0.17537499661557376,2,1,"['rate_limiting', 'corrupted_output']","{'search': 1, 'database': 1, 'calculator': 1}","{'database': 1, 'calculator': 1}",0.000601,{'corrupted': '\x00\x00not-json'},15
+multi_hop_09,multi_hop_reasoning,arb-naive,0,0.2,True,False,0,3,0.15224999515339732,1,0,['incorrect_response'],"{'search': 1, 'database': 1, 'calculator': 1}",{'search': 1},0.000601,15,15
+multi_hop_10,multi_hop_reasoning,arb-naive,0,0.2,False,False,0,3,0.34470800892449915,3,0,"['corrupted_output', 'partial_response', 'stale_cached_response']","{'search': 1, 'database': 1, 'calculator': 1}","{'search': 1, 'database': 1, 'calculator': 1}",0.000601,15 [STALE],15
+retrieval_11,information_retrieval,arb-naive,0,0.2,False,False,0,1,0.104957987787202,1,0,['partial_response'],{'search': 1},{'search': 1},0.000201,city_11 popula,city_11 population is 114707.
+retrieval_12,information_retrieval,arb-naive,0,0.2,False,False,0,1,0.03579101758077741,1,0,['partial_response'],{'search': 1},{'search': 1},0.000201,city_12 popula,city_12 population is 116044.
+retrieval_13,information_retrieval,arb-naive,0,0.2,False,False,0,1,0.030333001632243395,1,0,['incorrect_response'],{'search': 1},{'search': 1},0.000201,incorrect::city_13 population is 117381.,city_13 population is 117381.
+retrieval_14,information_retrieval,arb-naive,0,0.2,True,False,0,1,0.025042012566700578,0,0,[],{'search': 1},{},0.000201,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,arb-naive,0,0.2,True,False,0,1,0.02600002335384488,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,arb-naive,0,0.2,False,False,0,1,0.06637498154304922,1,0,['incorrect_response'],{'search': 1},{'search': 1},0.000201,incorrect::city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,arb-naive,0,0.2,True,False,0,1,0.02170799416489899,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,arb-naive,0,0.2,False,False,0,1,0.02079200930893421,1,1,['unavailable'],{'search': 1},{'search': 1},0.000201,tool unavailable,city_18 population is 124066.
+retrieval_19,information_retrieval,arb-naive,0,0.2,False,False,0,1,0.018582999473437667,1,0,['incorrect_response'],{'search': 1},{'search': 1},0.000201,incorrect::city_19 population is 125403.,city_19 population is 125403.
+retrieval_20,information_retrieval,arb-naive,0,0.2,False,False,0,1,0.022416003048419952,1,0,['corrupted_output'],{'search': 1},{'search': 1},0.000201,{'corrupted': '\x00\x00not-json'},city_20 population is 126740.
+numeric_21,numerical_reasoning,arb-naive,0,0.2,False,False,0,1,0.09120799950323999,1,1,['unavailable'],{'calculator': 1},{'calculator': 1},0.0002,tool unavailable,59
+numeric_22,numerical_reasoning,arb-naive,0,0.2,False,False,0,1,0.04929097485728562,1,0,['partial_response'],{'calculator': 1},{'calculator': 1},0.0002,,63
+numeric_23,numerical_reasoning,arb-naive,0,0.2,False,False,0,1,0.044665997847914696,1,0,['corrupted_output'],{'calculator': 1},{'calculator': 1},0.0002,{'corrupted': '\x00\x00not-json'},69
+numeric_24,numerical_reasoning,arb-naive,0,0.2,False,False,0,1,101.31829199963249,1,1,['timeout'],{'calculator': 1},{'calculator': 1},0.0002,tool call timed out,77
+numeric_25,numerical_reasoning,arb-naive,0,0.2,False,False,0,1,0.2482919953763485,1,0,['incorrect_response'],{'calculator': 1},{'calculator': 1},0.0002,94,87
+numeric_26,numerical_reasoning,arb-naive,0,0.2,False,False,0,1,0.12199999764561653,1,1,['unavailable'],{'calculator': 1},{'calculator': 1},0.0002,tool unavailable,99
+numeric_27,numerical_reasoning,arb-naive,0,0.2,True,False,0,1,0.11600001016631722,0,0,[],{'calculator': 1},{},0.0002,113,113
+numeric_28,numerical_reasoning,arb-naive,0,0.2,False,False,0,1,0.0959169992711395,1,0,['incorrect_response'],{'calculator': 1},{'calculator': 1},0.0002,87,80
+numeric_29,numerical_reasoning,arb-naive,0,0.2,False,False,0,1,0.07245800225064158,1,0,['stale_cached_response'],{'calculator': 1},{'calculator': 1},0.0002,84 [STALE],84
+numeric_30,numerical_reasoning,arb-naive,0,0.2,False,False,0,1,0.06320799002423882,1,0,['incorrect_response'],{'calculator': 1},{'calculator': 1},0.0002,97,90
+planning_31,planning,arb-naive,0,0.2,True,False,0,3,0.17462499090470374,2,0,"['incorrect_response', 'partial_response']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1}",0.000601,123,123
+planning_32,planning,arb-naive,0,0.2,False,False,0,3,0.06550000398419797,1,0,['stale_cached_response'],"{'file': 1, 'database': 1, 'calculator': 1}",{'calculator': 1},0.000601,168 [STALE],168
+planning_33,planning,arb-naive,0,0.2,False,False,0,3,0.059375015553086996,2,1,"['unavailable', 'stale_cached_response']","{'file': 1, 'database': 1, 'calculator': 1}","{'database': 1, 'calculator': 1}",0.000601,215 [STALE],215
+planning_34,planning,arb-naive,0,0.2,False,False,0,3,0.0816670071799308,3,1,"['unavailable', 'corrupted_output', 'corrupted_output']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1, 'calculator': 1}",0.000601,{'corrupted': '\x00\x00not-json'},264
+planning_35,planning,arb-naive,0,0.2,False,False,0,3,0.07174999336712062,3,1,"['unavailable', 'stale_cached_response', 'stale_cached_response']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1, 'calculator': 1}",0.000601,90 [STALE],90
+planning_36,planning,arb-naive,0,0.2,False,False,0,3,0.069500005338341,3,0,"['partial_response', 'stale_cached_response', 'corrupted_output']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1, 'calculator': 1}",0.000601,{'corrupted': '\x00\x00not-json'},138
+planning_37,planning,arb-naive,0,0.2,False,False,0,3,0.06229197606444359,3,2,"['incorrect_response', 'rate_limiting', 'unavailable']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1, 'calculator': 1}",0.000601,tool unavailable,188
+planning_38,planning,arb-naive,0,0.2,False,False,0,3,0.06454199319705367,3,2,"['rate_limiting', 'rate_limiting', 'incorrect_response']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1, 'calculator': 1}",0.000601,247,240
+planning_39,planning,arb-naive,0,0.2,False,False,0,3,101.55425002449192,3,2,"['timeout', 'partial_response', 'unavailable']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1, 'calculator': 1}",0.000601,tool unavailable,294
+planning_40,planning,arb-naive,0,0.2,True,False,0,3,0.20249999943189323,2,0,"['partial_response', 'stale_cached_response']","{'file': 1, 'database': 1, 'calculator': 1}","{'file': 1, 'database': 1}",0.000601,100,100
+orchestration_41,tool_orchestration,arb-naive,0,0.2,False,False,0,3,0.21525000920519233,2,1,"['rate_limiting', 'stale_cached_response']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'calculator': 1}",0.000601,110 [STALE],110
+orchestration_42,tool_orchestration,arb-naive,0,0.2,False,False,0,3,0.18454200471751392,3,1,"['incorrect_response', 'rate_limiting', 'corrupted_output']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1, 'calculator': 1}",0.000601,{'corrupted': '\x00\x00not-json'},107
+orchestration_43,tool_orchestration,arb-naive,0,0.2,False,False,0,3,0.0770410115364939,3,2,"['unavailable', 'incorrect_response', 'unavailable']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1, 'calculator': 1}",0.000601,tool unavailable,110
+orchestration_44,tool_orchestration,arb-naive,0,0.2,False,False,0,3,101.76687501370907,2,1,"['timeout', 'stale_cached_response']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'calculator': 1}",0.000601,109 [STALE],109
+orchestration_45,tool_orchestration,arb-naive,0,0.2,True,False,0,3,0.2043750137090683,2,1,"['stale_cached_response', 'unavailable']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1}",0.000601,112,112
+orchestration_46,tool_orchestration,arb-naive,0,0.2,False,False,0,3,0.16883297939784825,3,1,"['partial_response', 'incorrect_response', 'unavailable']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1, 'calculator': 1}",0.000601,tool unavailable,115
+orchestration_47,tool_orchestration,arb-naive,0,0.2,True,False,0,3,0.21433300571516156,2,2,"['unavailable', 'unavailable']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1}",0.000601,118,118
+orchestration_48,tool_orchestration,arb-naive,0,0.2,True,False,0,3,202.56829098798335,2,2,"['timeout', 'timeout']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1}",0.000601,111,111
+orchestration_49,tool_orchestration,arb-naive,0,0.2,False,False,0,3,0.13691699132323265,3,1,"['corrupted_output', 'rate_limiting', 'corrupted_output']","{'file': 1, 'search': 1, 'calculator': 1}","{'file': 1, 'search': 1, 'calculator': 1}",0.000601,{'corrupted': '\x00\x00not-json'},114
+orchestration_50,tool_orchestration,arb-naive,0,0.2,True,False,0,3,0.11391600128263235,1,1,['rate_limiting'],"{'file': 1, 'search': 1, 'calculator': 1}",{'search': 1},0.000601,117,117
+multi_hop_01,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,1,4,5199.192125000991,3,1,"['timeout', 'incorrect_response', 'incorrect_response']","{'search': 2, 'database': 1, 'calculator': 1}","{'search': 2, 'calculator': 1}",0.000801,22,15
+multi_hop_02,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,4,7,5116.830582992407,5,5,"['timeout', 'rate_limiting', 'stale_cached_response', 'timeout', 'timeout']","{'search': 1, 'database': 3, 'calculator': 3}","{'database': 2, 'calculator': 3}",0.001401,tool call timed out,15
+multi_hop_03,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,6,9,5549.087833001977,9,7,"['stale_cached_response', 'unavailable', 'stale_cached_response', 'stale_cached_response', 'corrupted_output', 'timeout', 'unavailable', 'timeout', 'incorrect_response']","{'search': 3, 'database': 3, 'calculator': 3}","{'search': 3, 'database': 3, 'calculator': 3}",0.001801,22,15
+multi_hop_04,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,3,6,5255.5561249901075,4,3,"['unavailable', 'rate_limiting', 'unavailable', 'incorrect_response']","{'search': 3, 'database': 2, 'calculator': 1}","{'search': 2, 'database': 1, 'calculator': 1}",0.001201,22,15
+multi_hop_05,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,3,6,5205.676291981945,5,4,"['unavailable', 'stale_cached_response', 'timeout', 'rate_limiting', 'incorrect_response']","{'search': 3, 'database': 2, 'calculator': 1}","{'search': 3, 'database': 1, 'calculator': 1}",0.001201,22,15
+multi_hop_06,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,True,True,5,8,7135.806208010763,6,6,"['partial_response', 'timeout', 'unavailable', 'unavailable', 'stale_cached_response', 'partial_response']","{'search': 2, 'database': 3, 'calculator': 3}","{'search': 1, 'database': 3, 'calculator': 2}",0.001601,15,15
+multi_hop_07,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,2,5,9211.765165993711,4,2,"['timeout', 'unavailable', 'partial_response', 'incorrect_response']","{'search': 3, 'database': 1, 'calculator': 1}","{'search': 3, 'calculator': 1}",0.001001,22,15
+multi_hop_08,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,4,7,5526.769124990096,5,5,"['rate_limiting', 'corrupted_output', 'partial_response', 'partial_response', 'unavailable']","{'search': 1, 'database': 3, 'calculator': 3}","{'database': 2, 'calculator': 3}",0.001401,tool unavailable,15
+multi_hop_09,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,True,False,0,3,4881.119249999756,1,0,['incorrect_response'],"{'search': 1, 'database': 1, 'calculator': 1}",{'search': 1},0.000601,15,15
+multi_hop_10,multi_hop_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,2,5,11463.302084011957,4,2,"['corrupted_output', 'partial_response', 'stale_cached_response', 'incorrect_response']","{'search': 3, 'database': 1, 'calculator': 1}","{'search': 3, 'calculator': 1}",0.001001,22,15
+retrieval_11,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.2,True,True,2,3,4241.127916000551,2,2,"['partial_response', 'stale_cached_response']",{'search': 3},{'search': 2},0.000601,city_11 population is 114707.,city_11 population is 114707.
+retrieval_12,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.2,False,False,2,3,1403.0771660036407,3,3,"['partial_response', 'rate_limiting', 'unavailable']",{'search': 3},{'search': 3},0.000601,tool unavailable,city_12 population is 116044.
+retrieval_13,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.2,False,False,2,3,1458.2072919874918,3,3,"['incorrect_response', 'timeout', 'rate_limiting']",{'search': 3},{'search': 3},0.000601,rate limited,city_13 population is 117381.
+retrieval_14,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.2,True,False,0,1,1384.4805420085322,0,0,[],{'search': 1},{},0.000201,city_14 population is 118718.,city_14 population is 118718.
+retrieval_15,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.2,True,False,0,1,1583.9252909936476,0,0,[],{'search': 1},{},0.000201,city_15 population is 120055.,city_15 population is 120055.
+retrieval_16,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.2,False,False,2,3,2765.6727080175187,3,2,"['incorrect_response', 'corrupted_output', 'incorrect_response']",{'search': 3},{'search': 3},0.000601,incorrect::city_16 population is 121392.,city_16 population is 121392.
+retrieval_17,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.2,True,False,0,1,1537.5608329777606,0,0,[],{'search': 1},{},0.000201,city_17 population is 122729.,city_17 population is 122729.
+retrieval_18,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.2,False,False,2,3,1505.1696249865927,3,2,"['unavailable', 'timeout', 'incorrect_response']",{'search': 3},{'search': 3},0.000601,incorrect::city_18 population is 124066.,city_18 population is 124066.
+retrieval_19,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.2,False,False,2,3,6105.623374984134,3,2,"['incorrect_response', 'stale_cached_response', 'stale_cached_response']",{'search': 3},{'search': 3},0.000601,city_19 population is 125403. [STALE],city_19 population is 125403.
+retrieval_20,information_retrieval,llm-claude-haiku-4-5-20251001,0,0.2,True,True,1,2,1430.212625011336,1,1,['corrupted_output'],{'search': 2},{'search': 1},0.000401,city_20 population is 126740.,city_20 population is 126740.
+numeric_21,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,1,2,1709.265957993921,2,1,"['unavailable', 'incorrect_response']",{'calculator': 2},{'calculator': 2},0.0004,66,59
+numeric_22,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,2,3,989.8809169826563,3,3,"['partial_response', 'unavailable', 'unavailable']",{'calculator': 3},{'calculator': 3},0.0006,tool unavailable,63
+numeric_23,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,2,3,1466.9878749991767,3,3,"['corrupted_output', 'stale_cached_response', 'unavailable']",{'calculator': 3},{'calculator': 3},0.0006,tool unavailable,69
+numeric_24,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,1,2,1223.7686249718536,2,1,"['timeout', 'incorrect_response']",{'calculator': 2},{'calculator': 2},0.0004,84,77
+numeric_25,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,0,1,921.3043750205543,1,0,['incorrect_response'],{'calculator': 1},{'calculator': 1},0.0002,94,87
+numeric_26,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,2,3,4572.621208004421,3,2,"['unavailable', 'stale_cached_response', 'incorrect_response']",{'calculator': 3},{'calculator': 3},0.0006,106,99
+numeric_27,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,True,False,0,1,1306.67612500838,0,0,[],{'calculator': 1},{},0.0002,113,113
+numeric_28,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,0,1,1789.8493749962654,1,0,['incorrect_response'],{'calculator': 1},{'calculator': 1},0.0002,87,80
+numeric_29,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,True,True,1,2,1909.6334159839898,1,1,['stale_cached_response'],{'calculator': 2},{'calculator': 1},0.0004,84,84
+numeric_30,numerical_reasoning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,0,1,1276.8318750022445,1,0,['incorrect_response'],{'calculator': 1},{'calculator': 1},0.0002,97,90
+planning_31,planning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,3,6,6213.363625021884,5,4,"['incorrect_response', 'partial_response', 'partial_response', 'timeout', 'timeout']","{'file': 1, 'database': 2, 'calculator': 3}","{'file': 1, 'database': 1, 'calculator': 3}",0.001201,tool call timed out,123
+planning_32,planning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,2,5,5297.491750010522,3,3,"['stale_cached_response', 'rate_limiting', 'corrupted_output']","{'file': 1, 'database': 1, 'calculator': 3}",{'calculator': 3},0.001001,{'corrupted': '\x00\x00not-json'},168
+planning_33,planning,llm-claude-haiku-4-5-20251001,0,0.2,True,True,4,7,5893.738332990324,5,4,"['unavailable', 'stale_cached_response', 'stale_cached_response', 'timeout', 'stale_cached_response']","{'file': 1, 'database': 3, 'calculator': 3}","{'database': 3, 'calculator': 2}",0.001401,215,215
+planning_34,planning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,4,7,2279.97845900245,6,6,"['unavailable', 'corrupted_output', 'corrupted_output', 'corrupted_output', 'partial_response', 'corrupted_output']","{'file': 3, 'database': 1, 'calculator': 3}","{'file': 3, 'calculator': 3}",0.001401,{'corrupted': '\x00\x00not-json'},264
+planning_35,planning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,5,8,3965.038666006876,7,6,"['unavailable', 'stale_cached_response', 'stale_cached_response', 'rate_limiting', 'rate_limiting', 'timeout', 'corrupted_output']","{'file': 3, 'database': 2, 'calculator': 3}","{'file': 3, 'database': 1, 'calculator': 3}",0.001601,{'corrupted': '\x00\x00not-json'},90
+planning_36,planning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,2,5,5422.366874990985,4,3,"['partial_response', 'stale_cached_response', 'corrupted_output', 'incorrect_response']","{'file': 3, 'database': 1, 'calculator': 1}","{'file': 3, 'calculator': 1}",0.001001,145,138
+planning_37,planning,llm-claude-haiku-4-5-20251001,0,0.2,True,True,2,5,3445.407916995464,4,3,"['incorrect_response', 'rate_limiting', 'unavailable', 'corrupted_output']","{'file': 1, 'database': 3, 'calculator': 1}","{'file': 1, 'database': 3}",0.001001,188,188
+planning_38,planning,llm-claude-haiku-4-5-20251001,0,0.2,True,True,4,7,6078.161709010601,5,4,"['rate_limiting', 'rate_limiting', 'incorrect_response', 'partial_response', 'unavailable']","{'file': 3, 'database': 1, 'calculator': 3}","{'file': 3, 'calculator': 2}",0.001401,240,240
+planning_39,planning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,6,9,10442.200290999608,9,7,"['timeout', 'partial_response', 'unavailable', 'unavailable', 'stale_cached_response', 'stale_cached_response', 'timeout', 'corrupted_output', 'stale_cached_response']","{'file': 3, 'database': 3, 'calculator': 3}","{'file': 3, 'database': 3, 'calculator': 3}",0.001801,294 [STALE],294
+planning_40,planning,llm-claude-haiku-4-5-20251001,0,0.2,False,False,4,7,8682.911250012694,5,4,"['partial_response', 'stale_cached_response', 'stale_cached_response', 'stale_cached_response', 'incorrect_response']","{'file': 3, 'database': 2, 'calculator': 2}","{'file': 2, 'database': 1, 'calculator': 2}",0.001401,107,100
+orchestration_41,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.2,False,False,4,7,9231.924416992115,5,5,"['rate_limiting', 'stale_cached_response', 'stale_cached_response', 'corrupted_output', 'timeout']","{'file': 2, 'search': 2, 'calculator': 3}","{'file': 1, 'search': 1, 'calculator': 3}",0.001401,tool call timed out,110
+orchestration_42,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.2,False,False,5,8,3841.217957990011,7,7,"['incorrect_response', 'rate_limiting', 'corrupted_output', 'partial_response', 'unavailable', 'unavailable', 'unavailable']","{'file': 3, 'search': 2, 'calculator': 3}","{'file': 3, 'search': 1, 'calculator': 3}",0.001601,tool unavailable,107
+orchestration_43,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.2,False,False,6,9,9265.67624998279,9,8,"['unavailable', 'incorrect_response', 'unavailable', 'unavailable', 'unavailable', 'timeout', 'timeout', 'unavailable', 'incorrect_response']","{'file': 3, 'search': 3, 'calculator': 3}","{'file': 3, 'search': 3, 'calculator': 3}",0.001801,117,110
+orchestration_44,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.2,False,False,4,7,7036.276707978686,5,5,"['timeout', 'stale_cached_response', 'stale_cached_response', 'partial_response', 'unavailable']","{'file': 2, 'search': 2, 'calculator': 3}","{'file': 1, 'search': 1, 'calculator': 3}",0.001401,tool unavailable,109
+orchestration_45,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.2,False,False,4,7,5569.512665999355,5,4,"['stale_cached_response', 'unavailable', 'partial_response', 'unavailable', 'partial_response']","{'file': 3, 'search': 1, 'calculator': 3}","{'file': 2, 'calculator': 3}",0.001401,,112
+orchestration_46,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.2,True,True,4,7,7056.204207998235,6,5,"['partial_response', 'incorrect_response', 'unavailable', 'timeout', 'timeout', 'partial_response']","{'file': 3, 'search': 3, 'calculator': 1}","{'file': 3, 'search': 3}",0.001401,115,115
+orchestration_47,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.2,True,True,4,7,4975.342666002689,4,4,"['unavailable', 'unavailable', 'corrupted_output', 'stale_cached_response']","{'file': 3, 'search': 2, 'calculator': 2}","{'file': 2, 'search': 1, 'calculator': 1}",0.001401,118,118
+orchestration_48,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.2,False,False,6,9,3934.6865419938695,8,8,"['timeout', 'timeout', 'stale_cached_response', 'partial_response', 'rate_limiting', 'unavailable', 'corrupted_output', 'unavailable']","{'file': 3, 'search': 3, 'calculator': 3}","{'file': 2, 'search': 3, 'calculator': 3}",0.001801,tool unavailable,111
+orchestration_49,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.2,False,False,5,8,2866.560374997789,8,7,"['corrupted_output', 'rate_limiting', 'corrupted_output', 'unavailable', 'incorrect_response', 'stale_cached_response', 'rate_limiting', 'timeout']","{'file': 3, 'search': 2, 'calculator': 3}","{'file': 3, 'search': 2, 'calculator': 3}",0.001601,tool call timed out,114
+orchestration_50,tool_orchestration,llm-claude-haiku-4-5-20251001,0,0.2,True,True,3,6,9109.007416991517,3,3,"['rate_limiting', 'partial_response', 'rate_limiting']","{'file': 1, 'search': 2, 'calculator': 3}","{'search': 1, 'calculator': 2}",0.001201,117,117
