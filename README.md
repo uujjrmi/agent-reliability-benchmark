@@ -132,7 +132,9 @@ The command writes `results/arb_results.csv`, `results/arb_results.json`, and th
 
 The table below shows empirical results from `examples/run_frontier_experiment.py` run on 2026-06-18
 with `anthropic:claude-haiku-4-5-20251001` (1 trial, 50 tasks, `--max-retries 2`).
-All numbers are read directly from `results/arb_frontier_results.csv`.
+The experiment produced 1,000 task-level evaluations across 50 tasks, 5 failure-probability
+levels, 3 deterministic baselines, and 1 Claude recovery agent. All numbers are read directly
+from `results/arb_frontier_results.csv`.
 
 **Success rate by model and failure probability**
 
@@ -158,6 +160,20 @@ Key observations:
 - The naive agent (no retries) degrades most steeply: success falls to 0.26 at p=0.20 versus 0.56 for the resilient baseline.
 
 Raw data: [`results/arb_frontier_results.csv`](results/arb_frontier_results.csv) · [`results/arb_frontier_results.json`](results/arb_frontier_results.json)
+
+Generated summary: [`results/summary.md`](results/summary.md)
+
+To recompute the summary from a result file:
+
+```bash
+python examples/summarize_results.py results/arb_frontier_results.json --output results/summary.md
+```
+
+To reproduce the committed Claude experiment when `ANTHROPIC_API_KEY` is available:
+
+```bash
+bash scripts/reproduce_frontier_results.sh
+```
 
 ## Visualization
 

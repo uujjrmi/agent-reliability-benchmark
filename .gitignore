@@ -13,10 +13,10 @@ figures/*.png
 # Track empirical frontier results and regenerated figures
 !results/arb_frontier_results.csv
 !results/arb_frontier_results.json
+!results/summary.md
 !figures/success_vs_failure_probability.png
 !figures/success_by_model.png
 !figures/recovery_by_failure_type.png
 !figures/recovery_by_category.png
 !figures/latency_distribution.png
 !figures/tool_reliability_analysis.png
-
